@@ -743,6 +743,11 @@ img { max-width: 100%; display: block; }
   background: var(--bg-secondary);
 }
 
+.project-card--featured .project-card__img--photo {
+  object-fit: cover;
+  padding: 0;
+}
+
 .project-card__placeholder {
   color: var(--text-muted);
   opacity: 0.3;

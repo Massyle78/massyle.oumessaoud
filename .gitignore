@@ -2,3 +2,13 @@ node_modules
 dist
 .DS_Store
 *.local
+
+# Local clone of a separate repo
+MurknaMurklor/
+
+# Raw photo originals (web-sized copies are committed instead)
+photos/AdoptAI-demo-tax-fraud.jpeg
+photos/Drone defene hackathon KTH.jpg
+photos/Final presentation Thesis Uppsala AI uncertainty.jpg
+photos/Hackahealth 2.jpg
+photos/Hackhealth disability EPFL.jpg

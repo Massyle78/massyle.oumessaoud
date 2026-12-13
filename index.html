@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Massyle Oumessaoud — AI Research Scientist & Data Engineer</title>
-  <meta name="description" content="Portfolio of Massyle Oumessaoud — AI Research Scientist at Uppsala University (Sweden), Data Engineer, and MSc candidate in Computer Science & AI at UTC. Building intelligent systems at the intersection of research and production." />
+  <title>Massyle Oumessaoud — Customer Engineer, Cloud & AI</title>
+  <meta name="description" content="Portfolio of Massyle Oumessaoud — Customer Engineer at S3NS (Thales × Google Cloud), former AI Research Scientist at Uppsala University, and Data Engineer. Building sovereign cloud and AI systems at the intersection of research and production." />
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Massyle Oumessaoud — AI Research Scientist" />
-  <meta property="og:description" content="AI Research Scientist at Uppsala University. Building decision support tools, Bayesian models, and data platforms." />
+  <meta property="og:title" content="Massyle Oumessaoud — Customer Engineer, Cloud & AI" />
+  <meta property="og:description" content="Customer Engineer at S3NS. Sovereign GenAI on Google Cloud, Bayesian decision support research, and data platforms." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://massyle78.github.io" />
   <meta property="og:image" content="https://massyle78.github.io/og-image.png" />
@@ -101,7 +101,7 @@
         <span class="hero__title-line reveal-text">Massyle</span>
         <span class="hero__title-line reveal-text">Oumessaoud<span class="accent">.</span></span>
       </h1>
-        <p class="hero__label reveal-text">AI Research Scientist</p>
+        <p class="hero__label reveal-text">Customer Engineer &middot; Cloud &amp; AI</p>
         <p class="hero__subtitle reveal-text">Visitor, recruiter, bot or just curious ? You are welcome ! Feel free to explore and contact me :)</p>
       <div class="hero__cta reveal-text">
         <a href="#projects" class="btn btn--primary">View Projects</a>
@@ -129,10 +129,13 @@
         </div>
         <div class="about__text">
           <p class="about__bio">
-            I'm an AI Research Scientist at <strong>Uppsala University</strong>, where I design decision support tools that help medical professionals navigate uncertainty in AI-driven diagnostics. My main focus is on Bayesian classification models and their associated evaluation metrics like ROC curves (Can a 3D representation better represent uncertainty ?). 
+            I'm a Customer Engineer at <strong>S3NS</strong> (Thales &times; Google Cloud) in Paris, where I help organizations in regulated sectors adopt cloud and AI securely, from the first conversation to a working prototype on sovereign cloud.
           </p>
           <p class="about__bio">
-            Previously, I architected and deployed a centralized data platform on Google Cloud Platform at <strong>Polynom</strong> (Paris), which completely reorganized the previous Excel-based workflow. The final product is an application that includes multiple dashboards and various data functionalities for the entire company. Before that, I published research on optimization algorithms at the <strong>University of Science and Technology of Hanoi</strong>.
+            Before that, I was an AI Research Scientist at <strong>Uppsala University</strong>, where I designed decision support tools that help medical professionals navigate uncertainty in AI-driven diagnostics. My main focus was on Bayesian classification models and their associated evaluation metrics like ROC curves (Can a 3D representation better represent uncertainty ?). 
+          </p>
+          <p class="about__bio">
+            Earlier, I architected and deployed a centralized data platform on Google Cloud Platform at <strong>Polynom</strong> (Paris), which completely reorganized the previous Excel-based workflow. The final product is an application that includes multiple dashboards and various data functionalities for the entire company. Before that, I published research on optimization algorithms at the <strong>University of Science and Technology of Hanoi</strong>.
           </p>
           <p class="about__bio">
             I'm completing my MSc in Computer Science, AI & Data Science at <strong>UTC</strong> (First class honors). I love participating in hackathons to meet new people, discover new ideas, and take on new challenges.
@@ -167,7 +170,8 @@
               <span class="skill-tag">SQL / NoSQL</span>
               <span class="skill-tag">PostgreSQL</span>
               <span class="skill-tag">Docker</span>
-              <span class="skill-tag">Kubernetes (Ongoing)</span>
+              <span class="skill-tag">Kubernetes / GKE</span>
+              <span class="skill-tag">BigQuery</span>
             </div>
           </div>
           <div class="skill-domain">
@@ -186,7 +190,8 @@
             <div class="skill-domain__tags">
               <span class="skill-tag">LangChain</span>
               <span class="skill-tag">MCP</span>
-              <span class="skill-tag">Vertex AI</span>
+              <span class="skill-tag">Vertex AI / Model Garden</span>
+              <span class="skill-tag">vLLM</span>
               <span class="skill-tag">Prompt Engineering</span>
               <span class="skill-tag">RAG</span>
               <span class="skill-tag">OpenClaw</span>
@@ -230,6 +235,7 @@
       <!-- Filter -->
       <div class="projects__filters">
         <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="opensource">Open Source</button>
         <button class="filter-btn" data-filter="research">Research</button>
         <button class="filter-btn" data-filter="product">Product</button>
         <button class="filter-btn" data-filter="hackathon">Hackathon</button>
@@ -237,21 +243,21 @@
       </div>
 
       <!-- Featured Project -->
-      <article class="project-card project-card--featured" data-category="research">
+      <article class="project-card project-card--featured" data-category="opensource">
         <div class="project-card__visual">
-          <img src="/photos/AI Decision Support.png" alt="AI Decision Support for Clinical Diagnostics" class="project-card__img" loading="lazy" />
+          <img src="/photos/tax-fraud-adoptai.jpg" alt="Massyle presenting the sovereign tax-fraud detection demo at AdoptAI" class="project-card__img project-card__img--photo" loading="lazy" />
         </div>
         <div class="project-card__content">
-          <span class="project-card__badge">Featured &middot; Research</span>
-          <h3 class="project-card__title">AI Decision Support for Clinical Diagnostics</h3>
-          <p class="project-card__problem"><strong>Problem:</strong> Medical staff struggle to interpret uncertainty in AI model outputs, leading to diagnostic errors.</p>
-          <p class="project-card__approach"><strong>Approach:</strong> Designed Python-based decision support tools leveraging Bayesian classification models. Evaluated performance with novel 3D ROC curve metrics and built user-friendly interfaces for non-technical clinical teams.</p>
-          <p class="project-card__result"><strong>Impact:</strong> Reduced diagnostic uncertainty interpretation errors. Translated complex statistical outputs into actionable clinical insights.</p>
+          <span class="project-card__badge">Featured &middot; Open Source &middot; Google Cloud</span>
+          <h3 class="project-card__title">Sovereign GenAI for Tax-Fraud Detection</h3>
+          <p class="project-card__problem"><strong>Problem:</strong> Tax authorities want generative AI on highly sensitive financial data, but the data must never leave a sovereign, controlled environment.</p>
+          <p class="project-card__approach"><strong>Approach:</strong> Contributed to Google&rsquo;s open-source Google Cloud Dedicated demos: BigQuery ML flags anomalous tax filings, and a RAG pipeline over BigQuery Vector Search grounds an LLM in tax policy. I first deployed open-weight models (Gemma / Mistral) on GKE GPUs with vLLM, then added Vertex AI Model Garden deployment for fast prototyping on the S3NS sovereign cloud.</p>
+          <p class="project-card__result"><strong>Impact:</strong> Public, reusable reference for sovereign AI, with a switchable LLM backend (GKE or Vertex AI). Presented live to attendees at AdoptAI in Paris.</p>
           <div class="project-card__stack">
-            <span>PyTorch</span><span>Pandas</span><span>NumPy</span><span>Scikit-learn</span>
+            <span>GKE</span><span>Vertex AI</span><span>Model Garden</span><span>vLLM</span><span>BigQuery ML</span><span>RAG</span><span>Terraform</span>
           </div>
           <div class="project-card__links">
-            <a href="https://github.com/Massyle78" target="_blank" rel="noopener" class="project-card__link">
+            <a href="https://github.com/GoogleCloudPlatform/google-cloud-dedicated-demos/tree/main/solutions/tax-enforcement" target="_blank" rel="noopener" class="project-card__link">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
               GitHub
             </a>
@@ -261,6 +267,54 @@
 
       <!-- Project Grid -->
       <div class="projects__grid">
+
+        <article class="project-card" data-category="research">
+          <div class="project-card__visual project-card__visual--small">
+            <img src="/photos/thesis-uppsala.jpg" alt="Massyle after the final thesis presentation on AI uncertainty" class="project-card__img" loading="lazy" />
+          </div>
+          <div class="project-card__content">
+            <span class="project-card__badge">Research &middot; MSc Thesis</span>
+            <h3 class="project-card__title">AI Decision Support for Clinical Diagnostics</h3>
+            <p class="project-card__problem"><strong>Problem:</strong> Medical staff struggle to interpret uncertainty in AI model outputs, leading to diagnostic errors.</p>
+            <p class="project-card__approach"><strong>Approach:</strong> Designed Python-based decision support tools leveraging Bayesian classification models. Evaluated performance with novel 3D ROC curve metrics and built user-friendly interfaces for non-technical clinical teams.</p>
+            <p class="project-card__result"><strong>Impact:</strong> Translated complex statistical outputs into actionable clinical insights. Concluded with the final presentation of my master&rsquo;s thesis at Uppsala University.</p>
+            <div class="project-card__stack">
+              <span>PyTorch</span><span>Pandas</span><span>NumPy</span><span>Scikit-learn</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="hackathon">
+          <div class="project-card__visual project-card__visual--small">
+            <img src="/photos/Drone defense hackathon 2.gif" alt="Drone flight with RF frequency-hopping overlay at the KTH Drone Defense Hackathon" class="project-card__img" loading="lazy" />
+          </div>
+          <div class="project-card__content">
+            <span class="project-card__badge">Hackathon &middot; KTH</span>
+            <h3 class="project-card__title">Drone Defense — RF Swarm Dissection</h3>
+            <p class="project-card__problem"><strong>Problem:</strong> Detecting and separating drones in a swarm whose frequency-hopping radio links (ExpressLRS over LoRa) collide in time and frequency, often below the noise floor.</p>
+            <p class="project-card__approach"><strong>Approach:</strong> Built a physics-based synthetic I/Q dataset generator: LoRa chirp modulation, ExpressLRS-style hopping for 3 to 10 drones, and controllable noise down to &minus;20&nbsp;dB SNR, with ground truth, spectrograms and a DBSCAN baseline.</p>
+            <p class="project-card__result"><strong>Impact:</strong> Gave the team fully labelled recordings (~46k packets, 82% colliding in the 10-drone case) to develop and benchmark source-separation algorithms.</p>
+            <div class="project-card__stack">
+              <span>Python</span><span>NumPy</span><span>SciPy</span><span>Signal Processing</span><span>RF / SDR</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="hackathon">
+          <div class="project-card__visual project-card__visual--small">
+            <img src="/photos/hackahealth-epfl.jpg" alt="Massyle and teammate at HackaHealth, EPFL, with the Le Foyer project board" class="project-card__img" loading="lazy" />
+          </div>
+          <div class="project-card__content">
+            <span class="project-card__badge">Hackathon &middot; EPFL</span>
+            <h3 class="project-card__title">HackaHealth — Accessible Public Transport</h3>
+            <p class="project-card__problem"><strong>Problem:</strong> People with disabilities such as autism often struggle to communicate and find their way in public transport: is this the right bus, the right direction, when to get off?</p>
+            <p class="project-card__approach"><strong>Approach:</strong> With the association Le Foyer, which supports these people daily, prototyped a mobile app and accessible on-board screens using pictograms and a simple interface: route and direction checks, stop alerts and a one-tap request for assistance.</p>
+            <p class="project-card__result"><strong>Impact:</strong> A co-designed prototype built around the real needs of Le Foyer&rsquo;s residents and caregivers.</p>
+            <div class="project-card__stack">
+              <span>Mobile</span><span>Accessibility</span><span>UX / Pictograms</span><span>Co-design</span>
+            </div>
+          </div>
+        </article>
 
         <article class="project-card" data-category="hackathon">
           <div class="project-card__visual project-card__visual--small">
@@ -397,7 +451,22 @@
 
         <div class="timeline__entry">
           <div class="timeline__dot" aria-hidden="true"></div>
-          <div class="timeline__date">Dec 2025 — Present</div>
+          <div class="timeline__date">Sep 2026 — Present</div>
+          <div class="timeline__card">
+            <h3 class="timeline__role">Customer Engineer</h3>
+            <p class="timeline__company">S3NS (Thales &times; Google Cloud) &middot; Paris, France</p>
+            <ul class="timeline__details">
+              <li>Help French organizations in regulated sectors adopt cloud and AI securely on sovereign Google Cloud technology</li>
+              <li>Design SecNumCloud-compliant architectures and turn client needs into working proofs of concept</li>
+              <li>Contributed a sovereign tax-fraud-detection GenAI demo to Google&rsquo;s open-source Google Cloud Dedicated demos</li>
+            </ul>
+            <div class="timeline__stack">BigQuery &middot; Vertex AI &middot; Gemini &middot; GKE &middot; Networking</div>
+          </div>
+        </div>
+
+        <div class="timeline__entry">
+          <div class="timeline__dot" aria-hidden="true"></div>
+          <div class="timeline__date">Dec 2025 — 2026</div>
           <div class="timeline__card">
             <h3 class="timeline__role">AI Research Scientist</h3>
             <p class="timeline__company">Uppsala University &middot; Stockholm, Sweden</p>
