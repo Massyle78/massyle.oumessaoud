@@ -751,8 +751,8 @@ textarea {
 
 .skills__grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
 }
 
 .skill-domain {
@@ -1209,9 +1209,16 @@ textarea {
 }
 
 .timeline__stack {
+  display: flex;
+  flex-wrap: wrap;
   font-weight: 500;
   font-size: 0.8rem;
   color: var(--text-muted);
+}
+
+.timeline__stack li + li::before {
+  content: '·';
+  margin-inline: 0.4em;
 }
 
 @media (width <= 600px) {
@@ -1497,6 +1504,10 @@ textarea {
 .skill-domain:nth-child(4),
 .metric:nth-child(4) {
   transition-delay: 0.3s;
+}
+
+.skill-domain:nth-child(5) {
+  transition-delay: 0.4s;
 }
 
 /* ---------- RESPONSIVE GLOBAL ---------- */

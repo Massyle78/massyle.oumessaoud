@@ -19,18 +19,21 @@ npm run preview   # serve the production build locally
 
 ```bash
 npm run lint      # ESLint + Stylelint + html-validate + Prettier check
+npm test          # tests for the KPI / Core Stack generator
 npm run format    # auto-format JS, CSS, JSON, Markdown and YAML
 ```
 
-CI runs `npm run lint` and `npm run build` on every pull request and push. Pushes to `main` are then deployed to GitHub Pages.
+CI runs `npm run lint`, `npm test` and `npm run build` on every pull request and push. Pushes to `main` are then deployed to GitHub Pages.
 
 ## Project structure
 
 ```
 ├── index.html                  # All page content (single page)
 ├── public/                     # Copied as-is: favicon, Open Graph image
+├── vite-plugins/               # Build-time generation of KPIs and Core Stack
 ├── src/
 │   ├── assets/images/          # Site images (hashed and optimised by Vite)
+│   ├── data/                   # KPI and Core Stack configuration
 │   ├── css/main.css            # Design tokens + all styles (BEM class names)
 │   └── js/
 │       ├── main.js             # Entry point: initialises each feature
@@ -43,6 +46,9 @@ CI runs `npm run lint` and `npm run build` on every pull request and push. Pushe
 
 - **Text, projects, experience:** edit `index.html` directly.
 - **New project card:** copy an `<article class="project-card reveal" data-category="…">` block. `data-category` must match one of the filter buttons' `data-filter` values.
+- **KPIs and Core Stack are generated at build time.** Don't edit them in `index.html`:
+  - _KPIs_ (`src/data/kpis.js`): each is either counted from the page (`selector`) or a fixed `value`. "Peer-reviewed Publication" counts `<article class="pub-entry" data-kind="peer-reviewed">`, and "Hackathon Finals" counts project cards with `data-award="finalist"` (or `"winner"`). "Production Data Platforms" and "Countries Worked In" are fixed values: update the number there.
+  - _Core Stack_ (`src/data/skills.js`): built from the tech tags on project cards (`project-card__stack`) and experience entries (`timeline__stack`). Just tag new work; if a tag is unknown, the build fails and names it, so you can add it to a domain (or `ALIASES` / `NOT_SKILLS`).
 - **Images:** add a web-sized copy (about 1280 px wide, 4:3 for project cards) to `src/assets/images/` with a kebab-case name, and set `width`/`height` on the `<img>`. Keep large originals in the git-ignored `photos/` folder.
 - **Colors:** design tokens are CSS custom properties at the top of `src/css/main.css` (`:root` for dark, `[data-theme='light']` for light).
 - **Fonts:** Satoshi (headings) and Switzer (body) from [Fontshare](https://www.fontshare.com/).

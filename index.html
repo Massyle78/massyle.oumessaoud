@@ -183,7 +183,7 @@
           <div class="about__grid">
             <div class="about__photo-wrapper">
               <div class="about__photo">
-                <img src="/src/assets/images/profile.jpg" alt="Portrait of Massyle Oumessaoud" width="640" height="640" loading="lazy" decoding="async" />
+                <img src="/src/assets/images/profile.jpg" alt="Portrait of Massyle Oumessaoud" width="720" height="960" loading="lazy" decoding="async" />
               </div>
               <div class="about__photo-accent" aria-hidden="true"></div>
             </div>
@@ -206,81 +206,12 @@
           <!-- Skills -->
           <div class="skills">
             <h3 class="skills__heading">Core Stack</h3>
-            <div class="skills__grid">
-              <div class="skill-domain reveal">
-                <h4 class="skill-domain__title">Machine Learning</h4>
-                <ul class="skill-domain__tags">
-                  <li class="skill-tag">PyTorch</li>
-                  <li class="skill-tag">Scikit-learn</li>
-                  <li class="skill-tag">PyMC (Ongoing)</li>
-                  <li class="skill-tag">MLflow</li>
-                  <li class="skill-tag">Pandas / Polars</li>
-                  <li class="skill-tag">NumPy</li>
-                  <li class="skill-tag">Matplotlib / Seaborn / Plotly</li>
-                  <li class="skill-tag">SciPy</li>
-                </ul>
-              </div>
-              <div class="skill-domain reveal">
-                <h4 class="skill-domain__title">Data Engineering</h4>
-                <ul class="skill-domain__tags">
-                  <li class="skill-tag">GCP</li>
-                  <li class="skill-tag">Snowflake</li>
-                  <li class="skill-tag">Airflow</li>
-                  <li class="skill-tag">Spark</li>
-                  <li class="skill-tag">SQL / NoSQL</li>
-                  <li class="skill-tag">PostgreSQL</li>
-                  <li class="skill-tag">Docker</li>
-                  <li class="skill-tag">Kubernetes / GKE</li>
-                  <li class="skill-tag">BigQuery</li>
-                </ul>
-              </div>
-              <div class="skill-domain reveal">
-                <h4 class="skill-domain__title">Development</h4>
-                <ul class="skill-domain__tags">
-                  <li class="skill-tag">Linux</li>
-                  <li class="skill-tag">Python</li>
-                  <li class="skill-tag">R</li>
-                  <li class="skill-tag">C/C++</li>
-                  <li class="skill-tag">Git</li>
-                  <li class="skill-tag">CI/CD</li>
-                </ul>
-              </div>
-              <div class="skill-domain reveal">
-                <h4 class="skill-domain__title">Generative AI</h4>
-                <ul class="skill-domain__tags">
-                  <li class="skill-tag">LangChain</li>
-                  <li class="skill-tag">MCP</li>
-                  <li class="skill-tag">Vertex AI / Model Garden</li>
-                  <li class="skill-tag">vLLM</li>
-                  <li class="skill-tag">Prompt Engineering</li>
-                  <li class="skill-tag">RAG</li>
-                  <li class="skill-tag">OpenClaw</li>
-                  <li class="skill-tag">Computer Vision</li>
-                  <li class="skill-tag">Hugging Face</li>
-                </ul>
-              </div>
-            </div>
+            <!-- Generated at build time from the tech tags below (see src/data/skills.js) -->
+            <div class="skills__grid" data-generated="core-stack"></div>
           </div>
 
-          <!-- Metrics: the real value is in the markup; JS only animates the count-up -->
-          <dl class="metrics">
-            <div class="metric reveal">
-              <dt class="metric__label">Peer-reviewed Publication</dt>
-              <dd class="metric__number" data-count="1" data-suffix="+">1+</dd>
-            </div>
-            <div class="metric reveal">
-              <dt class="metric__label">Hackathon Finals</dt>
-              <dd class="metric__number" data-count="2">2</dd>
-            </div>
-            <div class="metric reveal">
-              <dt class="metric__label">Production Data Platforms</dt>
-              <dd class="metric__number" data-count="3">3</dd>
-            </div>
-            <div class="metric reveal">
-              <dt class="metric__label">Countries Worked In</dt>
-              <dd class="metric__number" data-count="4">4</dd>
-            </div>
-          </dl>
+          <!-- Generated at build time from the project cards (see src/data/kpis.js) -->
+          <dl class="metrics" data-generated="kpis"></dl>
         </div>
       </section>
 
@@ -373,7 +304,7 @@
               </div>
             </article>
 
-            <article class="project-card reveal" data-category="hackathon">
+            <article class="project-card reveal" data-category="hackathon" data-award="finalist">
               <div class="project-card__visual">
                 <img src="/src/assets/images/google-ai-agents-hackathon.jpg" alt="Google AI Agents Hackathon" class="project-card__img" width="1280" height="960" loading="lazy" decoding="async" />
               </div>
@@ -395,7 +326,7 @@
               </div>
             </article>
 
-            <article class="project-card reveal" data-category="hackathon">
+            <article class="project-card reveal" data-category="hackathon" data-award="finalist">
               <div class="project-card__visual">
                 <img src="/src/assets/images/sopra-steria-hackathon.jpg" alt="Sopra Steria Hackathon" class="project-card__img" width="1280" height="960" loading="lazy" decoding="async" />
               </div>
@@ -461,7 +392,7 @@
           </div>
 
           <div class="publications__timeline">
-            <article class="pub-entry reveal">
+            <article class="pub-entry reveal" data-kind="peer-reviewed">
               <div class="pub-entry__icon" aria-hidden="true">
                 <svg class="icon"><use href="#icon-paper" /></svg>
               </div>
@@ -513,7 +444,7 @@
                   <li>Design SecNumCloud-compliant architectures and turn client needs into working proofs of concept</li>
                   <li>Contributed a sovereign tax-fraud-detection GenAI demo to Google&rsquo;s open-source Google Cloud Dedicated demos</li>
                 </ul>
-                <p class="timeline__stack">BigQuery &middot; Vertex AI &middot; Gemini &middot; GKE &middot; Networking</p>
+                <ul class="timeline__stack"><li>BigQuery</li><li>Vertex AI</li><li>Gemini</li><li>GKE</li><li>Networking</li></ul>
               </div>
             </li>
 
@@ -526,7 +457,7 @@
                   <li>Designed decision support tools for medical staff to interpret AI model uncertainty</li>
                   <li>Evaluated Bayesian models with novel 3D ROC metrics and built user-friendly interfaces for clinical teams</li>
                 </ul>
-                <p class="timeline__stack">PyTorch &middot; Pandas &middot; NumPy &middot; Scikit-learn</p>
+                <ul class="timeline__stack"><li>PyTorch</li><li>Pandas</li><li>NumPy</li><li>Scikit-learn</li></ul>
               </div>
             </li>
 
@@ -540,7 +471,7 @@
                   <li>Developed ELT pipelines translating business needs into technical solutions</li>
                   <li>Prototyped AI tools to automate internal processes</li>
                 </ul>
-                <p class="timeline__stack">GCP &middot; FastAPI &middot; PostgreSQL &middot; Airflow &middot; Docker</p>
+                <ul class="timeline__stack"><li>GCP</li><li>FastAPI</li><li>PostgreSQL</li><li>Airflow</li><li>Docker</li></ul>
               </div>
             </li>
 
@@ -553,7 +484,7 @@
                   <li>Optimized magnetic sensor designs using finite element analysis and PSO</li>
                   <li>Co-authored IEEE peer-reviewed paper on sensor optimization</li>
                 </ul>
-                <p class="timeline__stack">Python &middot; Ansys &middot; MATLAB</p>
+                <ul class="timeline__stack"><li>Python</li><li>Ansys</li><li>MATLAB</li></ul>
               </div>
             </li>
 

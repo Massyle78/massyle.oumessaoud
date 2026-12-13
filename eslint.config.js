@@ -18,7 +18,7 @@ export default [
     },
   },
   {
-    files: ['*.config.js'],
+    files: ['*.config.js', 'vite-plugins/**/*.js'],
     languageOptions: { globals: globals.node },
   },
 ];
