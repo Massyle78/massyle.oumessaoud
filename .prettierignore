@@ -1,0 +1,6 @@
+dist
+package-lock.json
+photos
+MurknaMurklor
+# HTML is kept hand-formatted (Prettier reflows inline content); html-validate checks it instead.
+index.html

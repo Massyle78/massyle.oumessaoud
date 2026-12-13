@@ -1,14 +1,15 @@
-node_modules
-dist
-.DS_Store
-*.local
+# Dependencies & build output
+node_modules/
+dist/
+
+# Local raw photo originals (web-ready copies live in src/assets/images/)
+photos/
 
 # Local clone of a separate repo
 MurknaMurklor/
 
-# Raw photo originals (web-sized copies are committed instead)
-photos/AdoptAI-demo-tax-fraud.jpeg
-photos/Drone defene hackathon KTH.jpg
-photos/Final presentation Thesis Uppsala AI uncertainty.jpg
-photos/Hackahealth 2.jpg
-photos/Hackhealth disability EPFL.jpg
+# OS / editor / local env
+.DS_Store
+*.local
+.env
+.env.*

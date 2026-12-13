@@ -1,640 +1,692 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Massyle Oumessaoud — Customer Engineer, Cloud & AI</title>
-  <meta name="description" content="Portfolio of Massyle Oumessaoud — Customer Engineer at S3NS (Thales × Google Cloud), former AI Research Scientist at Uppsala University, and Data Engineer. Building sovereign cloud and AI systems at the intersection of research and production." />
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Massyle Oumessaoud — Customer Engineer, Cloud &amp; AI</title>
+    <meta
+      name="description"
+      content="Portfolio of Massyle Oumessaoud — Customer Engineer at S3NS (Thales × Google Cloud), former AI Research Scientist at Uppsala University, and Data Engineer. Building sovereign cloud and AI systems at the intersection of research and production."
+    />
+    <link rel="canonical" href="https://app.massyle-oumessaoud.cloud/" />
+    <meta name="theme-color" content="#f5f5f0" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0a0a0f" media="(prefers-color-scheme: dark)" />
 
-  <!-- Open Graph -->
-  <meta property="og:title" content="Massyle Oumessaoud — Customer Engineer, Cloud & AI" />
-  <meta property="og:description" content="Customer Engineer at S3NS. Sovereign GenAI on Google Cloud, Bayesian decision support research, and data platforms." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://massyle78.github.io" />
-  <meta property="og:image" content="https://massyle78.github.io/og-image.png" />
-  <meta name="twitter:card" content="summary_large_image" />
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Massyle Oumessaoud" />
+    <meta property="og:title" content="Massyle Oumessaoud — Customer Engineer, Cloud & AI" />
+    <meta
+      property="og:description"
+      content="Customer Engineer at S3NS. Sovereign GenAI on Google Cloud, Bayesian decision support research, and data platforms."
+    />
+    <meta property="og:url" content="https://app.massyle-oumessaoud.cloud/" />
+    <meta property="og:image" content="https://app.massyle-oumessaoud.cloud/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
 
-  <!-- JSON-LD Structured Data -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Massyle Oumessaoud",
-    "url": "https://massyle78.github.io",
-    "jobTitle": "AI Research Scientist",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "Uppsala University"
-    },
-    "alumniOf": {
-      "@type": "CollegeOrUniversity",
-      "name": "Université de Technologie de Compiègne (UTC)"
-    },
-    "sameAs": [
-      "https://github.com/Massyle78",
-      "https://www.linkedin.com/in/massyle-oumessaoud/"
-    ]
-  }
-  </script>
+    <!-- Structured data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Massyle Oumessaoud",
+        "url": "https://app.massyle-oumessaoud.cloud/",
+        "image": "https://app.massyle-oumessaoud.cloud/og-image.png",
+        "jobTitle": "Customer Engineer",
+        "worksFor": { "@type": "Organization", "name": "S3NS" },
+        "alumniOf": [
+          { "@type": "CollegeOrUniversity", "name": "Université de Technologie de Compiègne (UTC)" },
+          { "@type": "CollegeOrUniversity", "name": "Uppsala University" }
+        ],
+        "sameAs": ["https://github.com/Massyle78", "https://www.linkedin.com/in/massyle-oumessaoud/"]
+      }
+    </script>
 
-  <!-- Fonts: Satoshi (display) + Switzer (body) from Fontshare -->
-  <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
-  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@700,900&f[]=switzer@400,500&display=swap" rel="stylesheet" />
+    <!-- Apply the saved theme before first paint to avoid a flash of the wrong theme -->
+    <script>
+      try {
+        const theme = localStorage.getItem('theme');
+        if (theme === 'dark' || theme === 'light') document.documentElement.dataset.theme = theme;
+      } catch {
+        /* storage unavailable: keep the default theme */
+      }
+      document.documentElement.classList.add('js');
+    </script>
 
-  <!-- Main CSS -->
-  <link rel="stylesheet" href="/src/css/main.css" />
+    <!-- Fonts: Satoshi (display) + Switzer (body) from Fontshare -->
+    <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+    <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://api.fontshare.com/v2/css?f[]=satoshi@700,900&f[]=switzer@400,500&display=swap"
+    />
 
-  <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-</head>
-<body>
+    <link rel="stylesheet" href="/src/css/main.css" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body>
+    <!-- Icon sprite: referenced below with <use href="#icon-…"> -->
+    <svg class="visually-hidden" aria-hidden="true" focusable="false">
+      <symbol id="icon-github" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path
+          d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+        />
+      </symbol>
+      <symbol id="icon-linkedin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+        <rect x="2" y="9" width="4" height="12" />
+        <circle cx="4" cy="4" r="2" />
+      </symbol>
+      <symbol id="icon-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+        <polyline points="22,6 12,13 2,6" />
+      </symbol>
+      <symbol id="icon-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+        <polyline points="15 3 21 3 21 9" />
+        <line x1="10" y1="14" x2="21" y2="3" />
+      </symbol>
+      <symbol id="icon-paper" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+        <polyline points="14 2 14 8 20 8" />
+        <line x1="16" y1="13" x2="8" y2="13" />
+        <line x1="16" y1="17" x2="8" y2="17" />
+        <polyline points="10 9 9 9 8 9" />
+      </symbol>
+      <symbol id="icon-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="11" cy="11" r="8" />
+        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+      </symbol>
+      <symbol id="icon-pen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M12 20h9" />
+        <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
+      </symbol>
+    </svg>
 
-  <!-- ========== NOISE OVERLAY ========== -->
-  <div class="noise-overlay" aria-hidden="true"></div>
-  <div class="mesh-gradient" aria-hidden="true"></div>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- ========== CUSTOM CURSOR ========== -->
-  <div class="cursor-dot" aria-hidden="true"></div>
-  <div class="cursor-ring" aria-hidden="true"></div>
+    <div class="noise-overlay" aria-hidden="true"></div>
+    <div class="mesh-gradient" aria-hidden="true"></div>
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-ring" aria-hidden="true"></div>
 
-  <!-- ========== NAVIGATION ========== -->
-  <nav class="nav" role="navigation" aria-label="Main navigation">
-    <a href="#hero" class="nav__logo">M<span class="accent">.</span>O</a>
-    <div class="nav__links">
-      <a href="#about" class="nav__link">About</a>
-      <a href="#projects" class="nav__link">Projects</a>
-      <a href="#publications" class="nav__link">Research</a>
-      <a href="#experience" class="nav__link">Experience</a>
-      <a href="#blog" class="nav__link">Notes</a>
-      <a href="#contact" class="nav__link">Contact</a>
-    </div>
-    <div class="nav__actions">
-      <button class="theme-toggle" aria-label="Toggle theme" title="Toggle light/dark mode">
-        <svg class="theme-toggle__icon theme-toggle__sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
-        </svg>
-        <svg class="theme-toggle__icon theme-toggle__moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-        </svg>
-      </button>
-      <button class="nav__burger" aria-label="Toggle menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
-
-  <!-- Mobile Menu -->
-  <div class="mobile-menu" aria-hidden="true">
-    <a href="#about" class="mobile-menu__link">About</a>
-    <a href="#projects" class="mobile-menu__link">Projects</a>
-    <a href="#publications" class="mobile-menu__link">Research</a>
-    <a href="#experience" class="mobile-menu__link">Experience</a>
-    <a href="#blog" class="mobile-menu__link">Notes</a>
-    <a href="#contact" class="mobile-menu__link">Contact</a>
-  </div>
-
-  <!-- ========== HERO ========== -->
-  <section id="hero" class="hero">
-    <canvas class="hero__canvas" aria-hidden="true"></canvas>
-    <div class="hero__content">
-      <h1 class="hero__title">
-        <span class="hero__title-line reveal-text">Massyle</span>
-        <span class="hero__title-line reveal-text">Oumessaoud<span class="accent">.</span></span>
-      </h1>
-        <p class="hero__label reveal-text">Customer Engineer &middot; Cloud &amp; AI</p>
-        <p class="hero__subtitle reveal-text">Visitor, recruiter, bot or just curious ? You are welcome ! Feel free to explore and contact me :)</p>
-      <div class="hero__cta reveal-text">
-        <a href="#projects" class="btn btn--primary">View Projects</a>
-        <a href="#contact" class="btn btn--ghost">Get in Touch</a>
-      </div>
-      <div class="hero__scroll-indicator" aria-hidden="true">
-        <div class="hero__scroll-line"></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== ABOUT ========== -->
-  <section id="about" class="section about">
-    <div class="container">
-      <div class="section__header">
-        <span class="section__number">01</span>
-        <h2 class="section__title">About</h2>
-      </div>
-      <div class="about__grid">
-        <div class="about__photo-wrapper">
-          <div class="about__photo">
-              <img src="/photos/Photo de profil Massyle.png" alt="Massyle Oumessaoud" loading="lazy" />
-          </div>
-          <div class="about__photo-accent" aria-hidden="true"></div>
+    <!-- ========== NAVIGATION ========== -->
+    <header>
+      <nav class="nav" aria-label="Main">
+        <a href="#hero" class="nav__logo" aria-label="Massyle Oumessaoud, back to top">M<span class="accent">.</span>O</a>
+        <div class="nav__links">
+          <a href="#about" class="nav__link">About</a>
+          <a href="#projects" class="nav__link">Projects</a>
+          <a href="#publications" class="nav__link">Research</a>
+          <a href="#experience" class="nav__link">Experience</a>
+          <a href="#notes" class="nav__link">Notes</a>
+          <a href="#contact" class="nav__link">Contact</a>
         </div>
-        <div class="about__text">
-          <p class="about__bio">
-            I'm a Customer Engineer at <strong>S3NS</strong> (Thales &times; Google Cloud) in Paris, where I help organizations in regulated sectors adopt cloud and AI securely, from the first conversation to a working prototype on sovereign cloud.
+        <div class="nav__actions">
+          <button type="button" class="theme-toggle" aria-label="Toggle dark mode">
+            <svg class="theme-toggle__icon theme-toggle__sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <circle cx="12" cy="12" r="5" />
+              <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+            </svg>
+            <svg class="theme-toggle__icon theme-toggle__moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+          </button>
+          <button type="button" class="nav__burger" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </nav>
+
+      <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile" inert>
+        <a href="#about" class="mobile-menu__link">About</a>
+        <a href="#projects" class="mobile-menu__link">Projects</a>
+        <a href="#publications" class="mobile-menu__link">Research</a>
+        <a href="#experience" class="mobile-menu__link">Experience</a>
+        <a href="#notes" class="mobile-menu__link">Notes</a>
+        <a href="#contact" class="mobile-menu__link">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- ========== HERO ========== -->
+      <section id="hero" class="hero">
+        <canvas class="hero__canvas" aria-hidden="true"></canvas>
+        <div class="hero__content">
+          <h1 class="hero__title">
+            <span class="hero__title-line hero__reveal">Massyle</span>
+            <span class="hero__title-line hero__reveal">Oumessaoud<span class="accent">.</span></span>
+          </h1>
+          <p class="hero__label hero__reveal">Customer Engineer &middot; Cloud &amp; AI</p>
+          <p class="hero__subtitle hero__reveal">
+            Visitor, recruiter, bot or just curious? You are welcome! Feel free to explore and contact me :)
           </p>
-          <p class="about__bio">
-            Before that, I was an AI Research Scientist at <strong>Uppsala University</strong>, where I designed decision support tools that help medical professionals navigate uncertainty in AI-driven diagnostics. My main focus was on Bayesian classification models and their associated evaluation metrics like ROC curves (Can a 3D representation better represent uncertainty ?). 
-          </p>
-          <p class="about__bio">
-            Earlier, I architected and deployed a centralized data platform on Google Cloud Platform at <strong>Polynom</strong> (Paris), which completely reorganized the previous Excel-based workflow. The final product is an application that includes multiple dashboards and various data functionalities for the entire company. Before that, I published research on optimization algorithms at the <strong>University of Science and Technology of Hanoi</strong>.
-          </p>
-          <p class="about__bio">
-            I'm completing my MSc in Computer Science, AI & Data Science at <strong>UTC</strong> (First class honors). I love participating in hackathons to meet new people, discover new ideas, and take on new challenges.
-          </p>
+          <div class="hero__cta hero__reveal">
+            <a href="#projects" class="btn btn--primary">View Projects</a>
+            <a href="#contact" class="btn btn--ghost">Get in Touch</a>
+          </div>
         </div>
-      </div>
+        <div class="hero__scroll-indicator" aria-hidden="true">
+          <div class="hero__scroll-line"></div>
+        </div>
+      </section>
 
-      <!-- Skills -->
-      <div class="skills">
-        <h3 class="skills__heading">Core Stack</h3>
-        <div class="skills__grid">
-          <div class="skill-domain">
-            <h4 class="skill-domain__title">Machine Learning</h4>
-            <div class="skill-domain__tags">
-              <span class="skill-tag">PyTorch</span>
-              <span class="skill-tag">Scikit-learn</span>
-              <span class="skill-tag">PyMC (Ongoing)</span>
-              <span class="skill-tag">MLflow</span>
-              <span class="skill-tag">Pandas / Polars</span>
-              <span class="skill-tag">NumPy</span>
-              <span class="skill-tag">Matplotlib / Seaborn / Plotly</span>
-              <span class="skill-tag">SciPy</span>
+      <!-- ========== ABOUT ========== -->
+      <section id="about" class="section" aria-labelledby="about-title">
+        <div class="container">
+          <div class="section__header">
+            <span class="section__number" aria-hidden="true">01</span>
+            <h2 id="about-title" class="section__title">About</h2>
+          </div>
+          <div class="about__grid">
+            <div class="about__photo-wrapper">
+              <div class="about__photo">
+                <img src="/src/assets/images/profile.jpg" alt="Portrait of Massyle Oumessaoud" width="640" height="640" loading="lazy" decoding="async" />
+              </div>
+              <div class="about__photo-accent" aria-hidden="true"></div>
+            </div>
+            <div class="about__text">
+              <p class="about__bio">
+                I'm a Customer Engineer at <strong>S3NS</strong> (Thales &times; Google Cloud) in Paris, where I help organizations in regulated sectors adopt cloud and AI securely, from the first conversation to a working prototype on sovereign cloud.
+              </p>
+              <p class="about__bio">
+                Before that, I was an AI Research Scientist at <strong>Uppsala University</strong>, where I designed decision support tools that help medical professionals navigate uncertainty in AI-driven diagnostics. My main focus was on Bayesian classification models and their associated evaluation metrics like ROC curves (can a 3D representation better represent uncertainty?).
+              </p>
+              <p class="about__bio">
+                Earlier, I architected and deployed a centralized data platform on Google Cloud Platform at <strong>Polynom</strong> (Paris), which completely reorganized the previous Excel-based workflow. The final product is an application that includes multiple dashboards and various data functionalities for the entire company. Before that, I published research on optimization algorithms at the <strong>University of Science and Technology of Hanoi</strong>.
+              </p>
+              <p class="about__bio">
+                I'm completing my MSc in Computer Science, AI &amp; Data Science at <strong>UTC</strong> (First class honors). I love participating in hackathons to meet new people, discover new ideas, and take on new challenges.
+              </p>
             </div>
           </div>
-          <div class="skill-domain">
-            <h4 class="skill-domain__title">Data Engineering</h4>
-            <div class="skill-domain__tags">
-              <span class="skill-tag">GCP</span>
-              <span class="skill-tag">Snowflake</span>
-              <span class="skill-tag">Airflow</span>
-              <span class="skill-tag">Spark</span>
-              <span class="skill-tag">SQL / NoSQL</span>
-              <span class="skill-tag">PostgreSQL</span>
-              <span class="skill-tag">Docker</span>
-              <span class="skill-tag">Kubernetes / GKE</span>
-              <span class="skill-tag">BigQuery</span>
-            </div>
-          </div>
-          <div class="skill-domain">
-            <h4 class="skill-domain__title">Development</h4>
-            <div class="skill-domain__tags">
-              <span class="skill-tag">Linux</span>
-              <span class="skill-tag">Python</span>
-              <span class="skill-tag">R</span>
-              <span class="skill-tag">C/C++</span>
-              <span class="skill-tag">Git</span>
-              <span class="skill-tag">CI/CD</span>
-            </div>
-          </div>
-          <div class="skill-domain">
-            <h4 class="skill-domain__title">Generative AI</h4>
-            <div class="skill-domain__tags">
-              <span class="skill-tag">LangChain</span>
-              <span class="skill-tag">MCP</span>
-              <span class="skill-tag">Vertex AI / Model Garden</span>
-              <span class="skill-tag">vLLM</span>
-              <span class="skill-tag">Prompt Engineering</span>
-              <span class="skill-tag">RAG</span>
-              <span class="skill-tag">OpenClaw</span>
-              <span class="skill-tag">Computer Vision</span>
-              <span class="skill-tag">Hugging Face</span>
-            </div>
-          </div>
-        </div>
-      </div>
 
-      <!-- Metrics -->
-      <div class="metrics">
-        <div class="metric" data-target="1" data-suffix="+">
-          <span class="metric__number">0</span>
-          <span class="metric__label">Peer-reviewed Publication</span>
+          <!-- Skills -->
+          <div class="skills">
+            <h3 class="skills__heading">Core Stack</h3>
+            <div class="skills__grid">
+              <div class="skill-domain reveal">
+                <h4 class="skill-domain__title">Machine Learning</h4>
+                <ul class="skill-domain__tags">
+                  <li class="skill-tag">PyTorch</li>
+                  <li class="skill-tag">Scikit-learn</li>
+                  <li class="skill-tag">PyMC (Ongoing)</li>
+                  <li class="skill-tag">MLflow</li>
+                  <li class="skill-tag">Pandas / Polars</li>
+                  <li class="skill-tag">NumPy</li>
+                  <li class="skill-tag">Matplotlib / Seaborn / Plotly</li>
+                  <li class="skill-tag">SciPy</li>
+                </ul>
+              </div>
+              <div class="skill-domain reveal">
+                <h4 class="skill-domain__title">Data Engineering</h4>
+                <ul class="skill-domain__tags">
+                  <li class="skill-tag">GCP</li>
+                  <li class="skill-tag">Snowflake</li>
+                  <li class="skill-tag">Airflow</li>
+                  <li class="skill-tag">Spark</li>
+                  <li class="skill-tag">SQL / NoSQL</li>
+                  <li class="skill-tag">PostgreSQL</li>
+                  <li class="skill-tag">Docker</li>
+                  <li class="skill-tag">Kubernetes / GKE</li>
+                  <li class="skill-tag">BigQuery</li>
+                </ul>
+              </div>
+              <div class="skill-domain reveal">
+                <h4 class="skill-domain__title">Development</h4>
+                <ul class="skill-domain__tags">
+                  <li class="skill-tag">Linux</li>
+                  <li class="skill-tag">Python</li>
+                  <li class="skill-tag">R</li>
+                  <li class="skill-tag">C/C++</li>
+                  <li class="skill-tag">Git</li>
+                  <li class="skill-tag">CI/CD</li>
+                </ul>
+              </div>
+              <div class="skill-domain reveal">
+                <h4 class="skill-domain__title">Generative AI</h4>
+                <ul class="skill-domain__tags">
+                  <li class="skill-tag">LangChain</li>
+                  <li class="skill-tag">MCP</li>
+                  <li class="skill-tag">Vertex AI / Model Garden</li>
+                  <li class="skill-tag">vLLM</li>
+                  <li class="skill-tag">Prompt Engineering</li>
+                  <li class="skill-tag">RAG</li>
+                  <li class="skill-tag">OpenClaw</li>
+                  <li class="skill-tag">Computer Vision</li>
+                  <li class="skill-tag">Hugging Face</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Metrics: the real value is in the markup; JS only animates the count-up -->
+          <dl class="metrics">
+            <div class="metric reveal">
+              <dt class="metric__label">Peer-reviewed Publication</dt>
+              <dd class="metric__number" data-count="1" data-suffix="+">1+</dd>
+            </div>
+            <div class="metric reveal">
+              <dt class="metric__label">Hackathon Finals</dt>
+              <dd class="metric__number" data-count="2">2</dd>
+            </div>
+            <div class="metric reveal">
+              <dt class="metric__label">Production Data Platforms</dt>
+              <dd class="metric__number" data-count="3">3</dd>
+            </div>
+            <div class="metric reveal">
+              <dt class="metric__label">Countries Worked In</dt>
+              <dd class="metric__number" data-count="4">4</dd>
+            </div>
+          </dl>
         </div>
-        <div class="metric" data-target="2">
-          <span class="metric__number">0</span>
-          <span class="metric__label">Hackathon Finals</span>
+      </section>
+
+      <!-- ========== PROJECTS ========== -->
+      <section id="projects" class="section" aria-labelledby="projects-title">
+        <div class="container">
+          <div class="section__header">
+            <span class="section__number" aria-hidden="true">02</span>
+            <h2 id="projects-title" class="section__title">Projects</h2>
+          </div>
+
+          <div class="projects__filters" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-filter="opensource" aria-pressed="false">Open Source</button>
+            <button type="button" class="filter-btn" data-filter="research" aria-pressed="false">Research</button>
+            <button type="button" class="filter-btn" data-filter="product" aria-pressed="false">Product</button>
+            <button type="button" class="filter-btn" data-filter="hackathon" aria-pressed="false">Hackathon</button>
+            <button type="button" class="filter-btn" data-filter="data" aria-pressed="false">Data Engineering</button>
+          </div>
+
+          <!-- Featured project -->
+          <article class="project-card project-card--featured reveal" data-category="opensource">
+            <div class="project-card__visual">
+              <img src="/src/assets/images/tax-fraud-adoptai.jpg" alt="Massyle presenting the sovereign tax-fraud detection demo at AdoptAI" class="project-card__img" width="1280" height="960" loading="lazy" decoding="async" />
+            </div>
+            <div class="project-card__content">
+              <span class="project-card__badge">Featured &middot; Open Source &middot; Google Cloud</span>
+              <h3 class="project-card__title">Sovereign GenAI for Tax-Fraud Detection</h3>
+              <p class="project-card__text"><strong>Problem:</strong> Tax authorities want generative AI on highly sensitive financial data, but the data must never leave a sovereign, controlled environment.</p>
+              <p class="project-card__text"><strong>Approach:</strong> Contributed to Google&rsquo;s open-source Google Cloud Dedicated demos: BigQuery ML flags anomalous tax filings, and a RAG pipeline over BigQuery Vector Search grounds an LLM in tax policy. I first deployed open-weight models (Gemma / Mistral) on GKE GPUs with vLLM, then added Vertex AI Model Garden deployment for fast prototyping on the S3NS sovereign cloud.</p>
+              <p class="project-card__text"><strong>Impact:</strong> Public, reusable reference for sovereign AI, with a switchable LLM backend (GKE or Vertex AI). Presented live to attendees at AdoptAI in Paris.</p>
+              <ul class="project-card__stack">
+                <li>GKE</li><li>Vertex AI</li><li>Model Garden</li><li>vLLM</li><li>BigQuery ML</li><li>RAG</li><li>Terraform</li>
+              </ul>
+              <div class="project-card__links">
+                <a href="https://github.com/GoogleCloudPlatform/google-cloud-dedicated-demos/tree/main/solutions/tax-enforcement" target="_blank" rel="noopener noreferrer" class="project-card__link">
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-github" /></svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <div class="projects__grid">
+            <article class="project-card reveal" data-category="research">
+              <div class="project-card__visual">
+                <img src="/src/assets/images/thesis-uppsala.jpg" alt="Massyle after the final thesis presentation on AI uncertainty" class="project-card__img" width="1200" height="900" loading="lazy" decoding="async" />
+              </div>
+              <div class="project-card__content">
+                <span class="project-card__badge">Research &middot; MSc Thesis</span>
+                <h3 class="project-card__title">AI Decision Support for Clinical Diagnostics</h3>
+                <p class="project-card__text"><strong>Problem:</strong> Medical staff struggle to interpret uncertainty in AI model outputs, leading to diagnostic errors.</p>
+                <p class="project-card__text"><strong>Approach:</strong> Designed Python-based decision support tools leveraging Bayesian classification models. Evaluated performance with novel 3D ROC curve metrics and built user-friendly interfaces for non-technical clinical teams.</p>
+                <p class="project-card__text"><strong>Impact:</strong> Translated complex statistical outputs into actionable clinical insights. Concluded with the final presentation of my master&rsquo;s thesis at Uppsala University.</p>
+                <ul class="project-card__stack">
+                  <li>PyTorch</li><li>Pandas</li><li>NumPy</li><li>Scikit-learn</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="hackathon">
+              <div class="project-card__visual">
+                <img src="/src/assets/images/drone-defense-kth.webp" alt="Drone flight with RF frequency-hopping overlay at the KTH Drone Defense Hackathon" class="project-card__img" width="454" height="256" loading="lazy" decoding="async" />
+              </div>
+              <div class="project-card__content">
+                <span class="project-card__badge">Hackathon &middot; KTH</span>
+                <h3 class="project-card__title">Drone Defense — RF Swarm Dissection</h3>
+                <p class="project-card__text"><strong>Problem:</strong> Detecting and separating drones in a swarm whose frequency-hopping radio links (ExpressLRS over LoRa) collide in time and frequency, often below the noise floor.</p>
+                <p class="project-card__text"><strong>Approach:</strong> Built a physics-based synthetic I/Q dataset generator: LoRa chirp modulation, ExpressLRS-style hopping for 3 to 10 drones, and controllable noise down to &minus;20&nbsp;dB SNR, with ground truth, spectrograms and a DBSCAN baseline.</p>
+                <p class="project-card__text"><strong>Impact:</strong> Gave the team fully labelled recordings (~46k packets, 82% colliding in the 10-drone case) to develop and benchmark source-separation algorithms.</p>
+                <ul class="project-card__stack">
+                  <li>Python</li><li>NumPy</li><li>SciPy</li><li>Signal Processing</li><li>RF / SDR</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="hackathon">
+              <div class="project-card__visual">
+                <img src="/src/assets/images/hackahealth-epfl.jpg" alt="Massyle and a teammate at HackaHealth, EPFL, with the Le Foyer project board" class="project-card__img" width="1280" height="960" loading="lazy" decoding="async" />
+              </div>
+              <div class="project-card__content">
+                <span class="project-card__badge">Hackathon &middot; EPFL</span>
+                <h3 class="project-card__title">HackaHealth — Accessible Public Transport</h3>
+                <p class="project-card__text"><strong>Problem:</strong> People with disabilities such as autism often struggle to communicate and find their way in public transport: is this the right bus, the right direction, when to get off?</p>
+                <p class="project-card__text"><strong>Approach:</strong> With the association Le Foyer, which supports these people daily, prototyped a mobile app and accessible on-board screens using pictograms and a simple interface: route and direction checks, stop alerts and a one-tap request for assistance.</p>
+                <p class="project-card__text"><strong>Impact:</strong> A co-designed prototype built around the real needs of Le Foyer&rsquo;s residents and caregivers.</p>
+                <ul class="project-card__stack">
+                  <li>Mobile</li><li>Accessibility</li><li>UX / Pictograms</li><li>Co-design</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="hackathon">
+              <div class="project-card__visual">
+                <img src="/src/assets/images/google-ai-agents-hackathon.jpg" alt="Google AI Agents Hackathon" class="project-card__img" width="1280" height="960" loading="lazy" decoding="async" />
+              </div>
+              <div class="project-card__content">
+                <span class="project-card__badge">Hackathon Finalist</span>
+                <h3 class="project-card__title">Google AI Agents — Biodiversity Monitoring</h3>
+                <p class="project-card__text"><strong>Problem:</strong> Monitoring biodiversity at scale requires processing massive satellite imagery with AI agents.</p>
+                <p class="project-card__text"><strong>Approach:</strong> Built an MVP on Google Cloud using LangChain agents and Vertex AI to analyze satellite imagery for ecological pattern detection.</p>
+                <p class="project-card__text"><strong>Impact:</strong> Finalist presentation before a technical jury. Demonstrated viable cloud-native AI pipeline for environmental monitoring.</p>
+                <ul class="project-card__stack">
+                  <li>LangChain</li><li>Vertex AI</li><li>GCP</li><li>Satellite APIs</li>
+                </ul>
+                <div class="project-card__links">
+                  <a href="https://github.com/Massyle78/reforestAI" target="_blank" rel="noopener noreferrer" class="project-card__link">
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-github" /></svg>
+                    GitHub
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="hackathon">
+              <div class="project-card__visual">
+                <img src="/src/assets/images/sopra-steria-hackathon.jpg" alt="Sopra Steria Hackathon" class="project-card__img" width="1280" height="960" loading="lazy" decoding="async" />
+              </div>
+              <div class="project-card__content">
+                <span class="project-card__badge">Hackathon Finalist</span>
+                <h3 class="project-card__title">Deepfake Voice Detection System</h3>
+                <p class="project-card__text"><strong>Problem:</strong> Rising deepfake audio attacks require robust voice authentication systems.</p>
+                <p class="project-card__text"><strong>Approach:</strong> Combined ML models (SpeechBrain, Torchaudio) with rule-based expert systems to build a hybrid detection pipeline. Deployed via Streamlit for real-time testing.</p>
+                <p class="project-card__text"><strong>Impact:</strong> Sopra Steria Hackathon finalist. Demonstrated effective deepfake detection combining neural and symbolic AI.</p>
+                <ul class="project-card__stack">
+                  <li>PyTorch</li><li>SpeechBrain</li><li>Torchaudio</li><li>Streamlit</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="product">
+              <div class="project-card__visual">
+                <img src="/src/assets/images/centralized-data-platform.png" alt="Architecture of the centralized data platform" class="project-card__img" width="1280" height="698" loading="lazy" decoding="async" />
+              </div>
+              <div class="project-card__content">
+                <span class="project-card__badge">Product</span>
+                <h3 class="project-card__title">Centralized Data Platform — Polynom</h3>
+                <p class="project-card__text"><strong>Problem:</strong> Fragmented client data sources causing slow processing, high costs, and data inconsistency.</p>
+                <p class="project-card__text"><strong>Approach:</strong> Architected a unified data platform on GCP with ELT pipelines (Airflow, FastAPI, PostgreSQL), Keycloak for auth, and Grafana for monitoring.</p>
+                <p class="project-card__text"><strong>Impact:</strong> Cut processing time significantly. Enabled sales teams to access unified analytics without engineering support.</p>
+                <ul class="project-card__stack">
+                  <li>GCP</li><li>FastAPI</li><li>Airflow</li><li>PostgreSQL</li><li>Docker</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="data">
+              <div class="project-card__visual">
+                <img src="/src/assets/images/healthcare-data-warehouse.png" alt="Healthcare data warehouse pipeline" class="project-card__img" width="1280" height="698" loading="lazy" decoding="async" />
+              </div>
+              <div class="project-card__content">
+                <span class="project-card__badge">Data Engineering</span>
+                <h3 class="project-card__title">Healthcare Data Warehouse</h3>
+                <p class="project-card__text"><strong>Problem:</strong> Sensitive medical data required secure, traceable ETL pipelines compliant with strict healthcare standards.</p>
+                <p class="project-card__text"><strong>Approach:</strong> Engineered end-to-end ETL pipelines on Snowflake with Spark, implementing full audit trails and CI/CD for reproducibility.</p>
+                <p class="project-card__text"><strong>Impact:</strong> Achieved full traceability compliance for medical data processing workflows.</p>
+                <ul class="project-card__stack">
+                  <li>Snowflake</li><li>Spark</li><li>SQL</li><li>CI/CD</li>
+                </ul>
+                <div class="project-card__links">
+                  <a href="https://github.com/paulcmt/SmartTeem" target="_blank" rel="noopener noreferrer" class="project-card__link">
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-github" /></svg>
+                    GitHub
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
         </div>
-        <div class="metric" data-target="3">
-          <span class="metric__number">0</span>
-          <span class="metric__label">Production Data Platforms</span>
+      </section>
+
+      <!-- ========== PUBLICATIONS ========== -->
+      <section id="publications" class="section" aria-labelledby="publications-title">
+        <div class="container">
+          <div class="section__header">
+            <span class="section__number" aria-hidden="true">03</span>
+            <h2 id="publications-title" class="section__title">Research &amp; Publications</h2>
+          </div>
+
+          <div class="publications__timeline">
+            <article class="pub-entry reveal">
+              <div class="pub-entry__icon" aria-hidden="true">
+                <svg class="icon"><use href="#icon-paper" /></svg>
+              </div>
+              <div class="pub-entry__content">
+                <span class="pub-entry__type">Peer-Reviewed Paper</span>
+                <h3 class="pub-entry__title">Optimal Design of a Magnetic Sensor for a Linear Machine</h3>
+                <p class="pub-entry__meta">EEE-AM 2023 &middot; IEEE &middot; Co-authored</p>
+                <p class="pub-entry__desc">Optimized magnetic sensor designs using finite element analysis and particle swarm optimization, maximizing detection performance while respecting peak flux density constraints.</p>
+                <a href="https://doi.org/10.1109/EEE-AM58328.2023.10394938" target="_blank" rel="noopener noreferrer" class="pub-entry__link">
+                  DOI: 10.1109/EEE-AM58328.2023.10394938
+                  <svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#icon-external" /></svg>
+                </a>
+              </div>
+              <span class="pub-entry__year">2023</span>
+            </article>
+
+            <article class="pub-entry reveal">
+              <div class="pub-entry__icon" aria-hidden="true">
+                <svg class="icon"><use href="#icon-search" /></svg>
+              </div>
+              <div class="pub-entry__content">
+                <span class="pub-entry__type">Ongoing Research</span>
+                <h3 class="pub-entry__title">3D ROC Curves for Bayesian Classification Evaluation</h3>
+                <p class="pub-entry__meta">Uppsala University &middot; 2025–Present</p>
+                <p class="pub-entry__desc">Developing novel evaluation metrics for Bayesian classification models using three-dimensional ROC surfaces. Building decision support interfaces for clinical teams.</p>
+              </div>
+              <span class="pub-entry__year">2025</span>
+            </article>
+          </div>
         </div>
-        <div class="metric" data-target="4">
-          <span class="metric__number">0</span>
-          <span class="metric__label">Countries Worked In</span>
+      </section>
+
+      <!-- ========== EXPERIENCE ========== -->
+      <section id="experience" class="section" aria-labelledby="experience-title">
+        <div class="container">
+          <div class="section__header">
+            <span class="section__number" aria-hidden="true">04</span>
+            <h2 id="experience-title" class="section__title">Experience</h2>
+          </div>
+
+          <ol class="timeline">
+            <li class="timeline__entry reveal">
+              <div class="timeline__date">Sep 2026 — Present</div>
+              <div class="timeline__card">
+                <h3 class="timeline__role">Customer Engineer</h3>
+                <p class="timeline__company">S3NS (Thales &times; Google Cloud) &middot; Paris, France</p>
+                <ul class="timeline__details">
+                  <li>Help French organizations in regulated sectors adopt cloud and AI securely on sovereign Google Cloud technology</li>
+                  <li>Design SecNumCloud-compliant architectures and turn client needs into working proofs of concept</li>
+                  <li>Contributed a sovereign tax-fraud-detection GenAI demo to Google&rsquo;s open-source Google Cloud Dedicated demos</li>
+                </ul>
+                <p class="timeline__stack">BigQuery &middot; Vertex AI &middot; Gemini &middot; GKE &middot; Networking</p>
+              </div>
+            </li>
+
+            <li class="timeline__entry reveal">
+              <div class="timeline__date">Dec 2025 — 2026</div>
+              <div class="timeline__card">
+                <h3 class="timeline__role">AI Research Scientist</h3>
+                <p class="timeline__company">Uppsala University &middot; Stockholm, Sweden</p>
+                <ul class="timeline__details">
+                  <li>Designed decision support tools for medical staff to interpret AI model uncertainty</li>
+                  <li>Evaluated Bayesian models with novel 3D ROC metrics and built user-friendly interfaces for clinical teams</li>
+                </ul>
+                <p class="timeline__stack">PyTorch &middot; Pandas &middot; NumPy &middot; Scikit-learn</p>
+              </div>
+            </li>
+
+            <li class="timeline__entry reveal">
+              <div class="timeline__date">Aug 2024 — Mar 2025</div>
+              <div class="timeline__card">
+                <h3 class="timeline__role">Data Engineer &amp; Data Scientist</h3>
+                <p class="timeline__company">Polynom &middot; Paris, France</p>
+                <ul class="timeline__details">
+                  <li>Architected a centralized data platform unifying client data sources</li>
+                  <li>Developed ELT pipelines translating business needs into technical solutions</li>
+                  <li>Prototyped AI tools to automate internal processes</li>
+                </ul>
+                <p class="timeline__stack">GCP &middot; FastAPI &middot; PostgreSQL &middot; Airflow &middot; Docker</p>
+              </div>
+            </li>
+
+            <li class="timeline__entry reveal">
+              <div class="timeline__date">Apr 2023 — Jul 2023</div>
+              <div class="timeline__card">
+                <h3 class="timeline__role">Research Assistant</h3>
+                <p class="timeline__company">University of Science and Technology of Hanoi &middot; Vietnam</p>
+                <ul class="timeline__details">
+                  <li>Optimized magnetic sensor designs using finite element analysis and PSO</li>
+                  <li>Co-authored IEEE peer-reviewed paper on sensor optimization</li>
+                </ul>
+                <p class="timeline__stack">Python &middot; Ansys &middot; MATLAB</p>
+              </div>
+            </li>
+
+            <li class="timeline__entry reveal">
+              <div class="timeline__date">2023 — 2026</div>
+              <div class="timeline__card">
+                <h3 class="timeline__role">MSc Computer Science, AI &amp; Data Science</h3>
+                <p class="timeline__company">Université de Technologie de Compiègne (UTC) &middot; France</p>
+                <ul class="timeline__details">
+                  <li>Excellence with Honors — Data Warehousing, Computer Vision, Algorithms &amp; Optimization</li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="timeline__entry reveal">
+              <div class="timeline__date">2020 — 2023</div>
+              <div class="timeline__card">
+                <h3 class="timeline__role">Bachelor's in Electrical Engineering (Top of the class)</h3>
+                <p class="timeline__company">CY Cergy Paris Université &middot; France</p>
+              </div>
+            </li>
+          </ol>
         </div>
+      </section>
+
+      <!-- ========== NOTES ========== -->
+      <section id="notes" class="section" aria-labelledby="notes-title">
+        <div class="container">
+          <div class="section__header">
+            <span class="section__number" aria-hidden="true">05</span>
+            <h2 id="notes-title" class="section__title">Technical Notes</h2>
+          </div>
+
+          <div class="coming-soon">
+            <svg class="coming-soon__icon" aria-hidden="true" focusable="false"><use href="#icon-pen" /></svg>
+            <h3 class="coming-soon__title">Coming Soon</h3>
+            <p class="coming-soon__text">Articles on electronics, applied ML, and lessons learned from real-world projects are on the way.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== CONTACT ========== -->
+      <section id="contact" class="section" aria-labelledby="contact-title">
+        <div class="container">
+          <div class="section__header">
+            <span class="section__number" aria-hidden="true">06</span>
+            <h2 id="contact-title" class="section__title">Get in Touch</h2>
+          </div>
+
+          <div class="contact__grid">
+            <div class="contact__text">
+              <p class="contact__intro">
+                Whether you're interested in research collaboration, have a data challenge to solve, or just want to discuss the future of AI — I'd love to hear from you.
+              </p>
+              <ul class="contact__socials">
+                <li>
+                  <a href="https://github.com/Massyle78" target="_blank" rel="noopener noreferrer" class="social-link">
+                    <svg class="icon icon--lg" aria-hidden="true" focusable="false"><use href="#icon-github" /></svg>
+                    GitHub
+                  </a>
+                </li>
+                <li>
+                  <a href="https://www.linkedin.com/in/massyle-oumessaoud/" target="_blank" rel="noopener noreferrer" class="social-link">
+                    <svg class="icon icon--lg" aria-hidden="true" focusable="false"><use href="#icon-linkedin" /></svg>
+                    LinkedIn
+                  </a>
+                </li>
+                <li>
+                  <a href="mailto:massyle.oumessaoud@etu.utc.fr" class="social-link">
+                    <svg class="icon icon--lg" aria-hidden="true" focusable="false"><use href="#icon-mail" /></svg>
+                    Email
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <form class="contact__form" action="https://formspree.io/f/mjgajeyo" method="POST">
+              <div class="form-group">
+                <label for="name" class="form-label">Name</label>
+                <input type="text" id="name" name="name" class="form-input" required autocomplete="name" />
+              </div>
+              <div class="form-group">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" id="email" name="email" class="form-input" required autocomplete="email" />
+              </div>
+              <div class="form-group">
+                <label for="message" class="form-label">Message</label>
+                <textarea id="message" name="message" class="form-input form-textarea" rows="5" required></textarea>
+              </div>
+              <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+      <div class="container footer__inner">
+        <nav class="footer__nav" aria-label="Footer">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#publications">Research</a>
+          <a href="#experience">Experience</a>
+          <a href="#notes">Notes</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <p class="footer__copy">&copy; 2026 Massyle Oumessaoud.</p>
+      </div>
+    </footer>
+
+    <!-- ========== TERMINAL EASTER EGG (press the ` key) ========== -->
+    <div class="terminal" id="terminal" role="dialog" aria-label="Terminal" hidden>
+      <div class="terminal__header">
+        <span class="terminal__dot terminal__dot--red" aria-hidden="true"></span>
+        <span class="terminal__dot terminal__dot--yellow" aria-hidden="true"></span>
+        <span class="terminal__dot terminal__dot--green" aria-hidden="true"></span>
+        <span class="terminal__title">massyle@portfolio:~$</span>
+        <button type="button" class="terminal__close" aria-label="Close terminal">&times;</button>
+      </div>
+      <div class="terminal__body">
+        <p><span class="terminal__prompt">$</span> cat about.txt</p>
+        <p class="terminal__output">Massyle Oumessaoud — Customer Engineer, Cloud &amp; AI</p>
+        <p class="terminal__output">S3NS (Thales × Google Cloud) | ex-Uppsala University | UTC MSc CS &amp; AI</p>
+        <p class="terminal__output">---</p>
+        <p><span class="terminal__prompt">$</span> ls skills/</p>
+        <p class="terminal__output">gke/  vertex-ai/  bigquery/  pytorch/  langchain/  airflow/  docker/</p>
+        <p><span class="terminal__prompt">$</span> echo $STATUS</p>
+        <p class="terminal__output">Open to research collaborations and exciting challenges.</p>
+        <p><span class="terminal__prompt">$</span> <span class="terminal__cursor">_</span></p>
       </div>
     </div>
-  </section>
 
-  <!-- ========== PROJECTS ========== -->
-  <section id="projects" class="section projects">
-    <div class="container">
-      <div class="section__header">
-        <span class="section__number">02</span>
-        <h2 class="section__title">Projects</h2>
-      </div>
-
-      <!-- Filter -->
-      <div class="projects__filters">
-        <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="opensource">Open Source</button>
-        <button class="filter-btn" data-filter="research">Research</button>
-        <button class="filter-btn" data-filter="product">Product</button>
-        <button class="filter-btn" data-filter="hackathon">Hackathon</button>
-        <button class="filter-btn" data-filter="data">Data Engineering</button>
-      </div>
-
-      <!-- Featured Project -->
-      <article class="project-card project-card--featured" data-category="opensource">
-        <div class="project-card__visual">
-          <img src="/photos/tax-fraud-adoptai.jpg" alt="Massyle presenting the sovereign tax-fraud detection demo at AdoptAI" class="project-card__img project-card__img--photo" loading="lazy" />
-        </div>
-        <div class="project-card__content">
-          <span class="project-card__badge">Featured &middot; Open Source &middot; Google Cloud</span>
-          <h3 class="project-card__title">Sovereign GenAI for Tax-Fraud Detection</h3>
-          <p class="project-card__problem"><strong>Problem:</strong> Tax authorities want generative AI on highly sensitive financial data, but the data must never leave a sovereign, controlled environment.</p>
-          <p class="project-card__approach"><strong>Approach:</strong> Contributed to Google&rsquo;s open-source Google Cloud Dedicated demos: BigQuery ML flags anomalous tax filings, and a RAG pipeline over BigQuery Vector Search grounds an LLM in tax policy. I first deployed open-weight models (Gemma / Mistral) on GKE GPUs with vLLM, then added Vertex AI Model Garden deployment for fast prototyping on the S3NS sovereign cloud.</p>
-          <p class="project-card__result"><strong>Impact:</strong> Public, reusable reference for sovereign AI, with a switchable LLM backend (GKE or Vertex AI). Presented live to attendees at AdoptAI in Paris.</p>
-          <div class="project-card__stack">
-            <span>GKE</span><span>Vertex AI</span><span>Model Garden</span><span>vLLM</span><span>BigQuery ML</span><span>RAG</span><span>Terraform</span>
-          </div>
-          <div class="project-card__links">
-            <a href="https://github.com/GoogleCloudPlatform/google-cloud-dedicated-demos/tree/main/solutions/tax-enforcement" target="_blank" rel="noopener" class="project-card__link">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-              GitHub
-            </a>
-          </div>
-        </div>
-      </article>
-
-      <!-- Project Grid -->
-      <div class="projects__grid">
-
-        <article class="project-card" data-category="research">
-          <div class="project-card__visual project-card__visual--small">
-            <img src="/photos/thesis-uppsala.jpg" alt="Massyle after the final thesis presentation on AI uncertainty" class="project-card__img" loading="lazy" />
-          </div>
-          <div class="project-card__content">
-            <span class="project-card__badge">Research &middot; MSc Thesis</span>
-            <h3 class="project-card__title">AI Decision Support for Clinical Diagnostics</h3>
-            <p class="project-card__problem"><strong>Problem:</strong> Medical staff struggle to interpret uncertainty in AI model outputs, leading to diagnostic errors.</p>
-            <p class="project-card__approach"><strong>Approach:</strong> Designed Python-based decision support tools leveraging Bayesian classification models. Evaluated performance with novel 3D ROC curve metrics and built user-friendly interfaces for non-technical clinical teams.</p>
-            <p class="project-card__result"><strong>Impact:</strong> Translated complex statistical outputs into actionable clinical insights. Concluded with the final presentation of my master&rsquo;s thesis at Uppsala University.</p>
-            <div class="project-card__stack">
-              <span>PyTorch</span><span>Pandas</span><span>NumPy</span><span>Scikit-learn</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="hackathon">
-          <div class="project-card__visual project-card__visual--small">
-            <img src="/photos/Drone defense hackathon 2.gif" alt="Drone flight with RF frequency-hopping overlay at the KTH Drone Defense Hackathon" class="project-card__img" loading="lazy" />
-          </div>
-          <div class="project-card__content">
-            <span class="project-card__badge">Hackathon &middot; KTH</span>
-            <h3 class="project-card__title">Drone Defense — RF Swarm Dissection</h3>
-            <p class="project-card__problem"><strong>Problem:</strong> Detecting and separating drones in a swarm whose frequency-hopping radio links (ExpressLRS over LoRa) collide in time and frequency, often below the noise floor.</p>
-            <p class="project-card__approach"><strong>Approach:</strong> Built a physics-based synthetic I/Q dataset generator: LoRa chirp modulation, ExpressLRS-style hopping for 3 to 10 drones, and controllable noise down to &minus;20&nbsp;dB SNR, with ground truth, spectrograms and a DBSCAN baseline.</p>
-            <p class="project-card__result"><strong>Impact:</strong> Gave the team fully labelled recordings (~46k packets, 82% colliding in the 10-drone case) to develop and benchmark source-separation algorithms.</p>
-            <div class="project-card__stack">
-              <span>Python</span><span>NumPy</span><span>SciPy</span><span>Signal Processing</span><span>RF / SDR</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="hackathon">
-          <div class="project-card__visual project-card__visual--small">
-            <img src="/photos/hackahealth-epfl.jpg" alt="Massyle and teammate at HackaHealth, EPFL, with the Le Foyer project board" class="project-card__img" loading="lazy" />
-          </div>
-          <div class="project-card__content">
-            <span class="project-card__badge">Hackathon &middot; EPFL</span>
-            <h3 class="project-card__title">HackaHealth — Accessible Public Transport</h3>
-            <p class="project-card__problem"><strong>Problem:</strong> People with disabilities such as autism often struggle to communicate and find their way in public transport: is this the right bus, the right direction, when to get off?</p>
-            <p class="project-card__approach"><strong>Approach:</strong> With the association Le Foyer, which supports these people daily, prototyped a mobile app and accessible on-board screens using pictograms and a simple interface: route and direction checks, stop alerts and a one-tap request for assistance.</p>
-            <p class="project-card__result"><strong>Impact:</strong> A co-designed prototype built around the real needs of Le Foyer&rsquo;s residents and caregivers.</p>
-            <div class="project-card__stack">
-              <span>Mobile</span><span>Accessibility</span><span>UX / Pictograms</span><span>Co-design</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="hackathon">
-          <div class="project-card__visual project-card__visual--small">
-            <img src="/photos/hackathon_google.jfif" alt="Google AI Agents Hackathon" class="project-card__img" loading="lazy" />
-          </div>
-          <div class="project-card__content">
-            <span class="project-card__badge">Hackathon Finalist</span>
-            <h3 class="project-card__title">Google AI Agents — Biodiversity Monitoring</h3>
-            <p class="project-card__problem"><strong>Problem:</strong> Monitoring biodiversity at scale requires processing massive satellite imagery with AI agents.</p>
-            <p class="project-card__approach"><strong>Approach:</strong> Built an MVP on Google Cloud using LangChain agents and Vertex AI to analyze satellite imagery for ecological pattern detection.</p>
-            <p class="project-card__result"><strong>Impact:</strong> Finalist presentation before a technical jury. Demonstrated viable cloud-native AI pipeline for environmental monitoring.</p>
-            <div class="project-card__stack">
-              <span>LangChain</span><span>Vertex AI</span><span>GCP</span><span>Satellite APIs</span>
-            </div>
-            <div class="project-card__links">
-              <a href="https://github.com/Massyle78/reforestAI" target="_blank" rel="noopener" class="project-card__link">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-                GitHub
-              </a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="hackathon">
-          <div class="project-card__visual project-card__visual--small">
-            <img src="/photos/hackathon_sopra.jfif" alt="Sopra Steria Hackathon" class="project-card__img" loading="lazy" />
-          </div>
-          <div class="project-card__content">
-            <span class="project-card__badge">Hackathon Finalist</span>
-            <h3 class="project-card__title">Deepfake Voice Detection System</h3>
-            <p class="project-card__problem"><strong>Problem:</strong> Rising deepfake audio attacks require robust voice authentication systems.</p>
-            <p class="project-card__approach"><strong>Approach:</strong> Combined ML models (SpeechBrain, Torchaudio) with rule-based expert systems to build a hybrid detection pipeline. Deployed via Streamlit for real-time testing.</p>
-            <p class="project-card__result"><strong>Impact:</strong> Sopra Steria Hackathon finalist. Demonstrated effective deepfake detection combining neural and symbolic AI.</p>
-            <div class="project-card__stack">
-              <span>PyTorch</span><span>SpeechBrain</span><span>Torchaudio</span><span>Streamlit</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="product">
-          <div class="project-card__visual project-card__visual--small">
-            <img src="/photos/centralised_platform.png" alt="Centralized Data Platform" class="project-card__img" loading="lazy" />
-          </div>
-          <div class="project-card__content">
-            <span class="project-card__badge">Product</span>
-            <h3 class="project-card__title">Centralized Data Platform — Polynom</h3>
-            <p class="project-card__problem"><strong>Problem:</strong> Fragmented client data sources causing slow processing, high costs, and data inconsistency.</p>
-            <p class="project-card__approach"><strong>Approach:</strong> Architected a unified data platform on GCP with ELT pipelines (Airflow, FastAPI, PostgreSQL), Keycloak for auth, and Grafana for monitoring.</p>
-            <p class="project-card__result"><strong>Impact:</strong> Cut processing time significantly. Enabled sales teams to access unified analytics without engineering support.</p>
-            <div class="project-card__stack">
-              <span>GCP</span><span>FastAPI</span><span>Airflow</span><span>PostgreSQL</span><span>Docker</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="data">
-          <div class="project-card__visual project-card__visual--small">
-            <img src="/photos/datawharehouse_pipeline.png" alt="Healthcare Data Warehouse" class="project-card__img" loading="lazy" />
-          </div>
-          <div class="project-card__content">
-            <span class="project-card__badge">Data Engineering</span>
-            <h3 class="project-card__title">Healthcare Data Warehouse</h3>
-            <p class="project-card__problem"><strong>Problem:</strong> Sensitive medical data required secure, traceable ETL pipelines compliant with strict healthcare standards.</p>
-            <p class="project-card__approach"><strong>Approach:</strong> Engineered end-to-end ETL pipelines on Snowflake with Spark, implementing full audit trails and CI/CD for reproducibility.</p>
-            <p class="project-card__result"><strong>Impact:</strong> Achieved full traceability compliance for medical data processing workflows.</p>
-            <div class="project-card__stack">
-              <span>Snowflake</span><span>Spark</span><span>SQL</span><span>CI/CD</span>
-            </div>
-            <div class="project-card__links">
-              <a href="https://github.com/paulcmt/SmartTeem" target="_blank" rel="noopener" class="project-card__link">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-                GitHub
-              </a>
-            </div>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== PUBLICATIONS ========== -->
-  <section id="publications" class="section publications">
-    <div class="container">
-      <div class="section__header">
-        <span class="section__number">03</span>
-        <h2 class="section__title">Research & Publications</h2>
-      </div>
-
-      <div class="publications__timeline">
-        <div class="pub-entry">
-          <div class="pub-entry__icon" aria-label="Paper">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
-          </div>
-          <div class="pub-entry__content">
-            <span class="pub-entry__type">Peer-Reviewed Paper</span>
-            <h3 class="pub-entry__title">Optimal Design of a Magnetic Sensor for a Linear Machine</h3>
-            <p class="pub-entry__meta">EEE-AM 2023 &middot; IEEE &middot; Co-authored</p>
-            <p class="pub-entry__desc">Optimized magnetic sensor designs using finite element analysis and particle swarm optimization, maximizing detection performance while respecting peak flux density constraints.</p>
-            <a href="https://doi.org/10.1109/EEE-AM58328.2023.10394938" target="_blank" rel="noopener" class="pub-entry__link">
-              DOI: 10.1109/EEE-AM58328.2023.10394938
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            </a>
-          </div>
-          <span class="pub-entry__year">2023</span>
-        </div>
-
-        <div class="pub-entry">
-          <div class="pub-entry__icon" aria-label="Research">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-          </div>
-          <div class="pub-entry__content">
-            <span class="pub-entry__type">Ongoing Research</span>
-            <h3 class="pub-entry__title">3D ROC Curves for Bayesian Classification Evaluation</h3>
-            <p class="pub-entry__meta">Uppsala University &middot; 2025–Present</p>
-            <p class="pub-entry__desc">Developing novel evaluation metrics for Bayesian classification models using three-dimensional ROC surfaces. Building decision support interfaces for clinical teams.</p>
-          </div>
-          <span class="pub-entry__year">2025</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== EXPERIENCE ========== -->
-  <section id="experience" class="section experience">
-    <div class="container">
-      <div class="section__header">
-        <span class="section__number">04</span>
-        <h2 class="section__title">Experience</h2>
-      </div>
-
-      <div class="timeline">
-        <div class="timeline__line" aria-hidden="true"></div>
-
-        <div class="timeline__entry">
-          <div class="timeline__dot" aria-hidden="true"></div>
-          <div class="timeline__date">Sep 2026 — Present</div>
-          <div class="timeline__card">
-            <h3 class="timeline__role">Customer Engineer</h3>
-            <p class="timeline__company">S3NS (Thales &times; Google Cloud) &middot; Paris, France</p>
-            <ul class="timeline__details">
-              <li>Help French organizations in regulated sectors adopt cloud and AI securely on sovereign Google Cloud technology</li>
-              <li>Design SecNumCloud-compliant architectures and turn client needs into working proofs of concept</li>
-              <li>Contributed a sovereign tax-fraud-detection GenAI demo to Google&rsquo;s open-source Google Cloud Dedicated demos</li>
-            </ul>
-            <div class="timeline__stack">BigQuery &middot; Vertex AI &middot; Gemini &middot; GKE &middot; Networking</div>
-          </div>
-        </div>
-
-        <div class="timeline__entry">
-          <div class="timeline__dot" aria-hidden="true"></div>
-          <div class="timeline__date">Dec 2025 — 2026</div>
-          <div class="timeline__card">
-            <h3 class="timeline__role">AI Research Scientist</h3>
-            <p class="timeline__company">Uppsala University &middot; Stockholm, Sweden</p>
-            <ul class="timeline__details">
-              <li>Designed decision support tools for medical staff to interpret AI model uncertainty</li>
-              <li>Evaluated Bayesian models with novel 3D ROC metrics and built user-friendly interfaces for clinical teams</li>
-            </ul>
-            <div class="timeline__stack">PyTorch &middot; Pandas &middot; NumPy &middot; Scikit-learn</div>
-          </div>
-        </div>
-
-        <div class="timeline__entry">
-          <div class="timeline__dot" aria-hidden="true"></div>
-          <div class="timeline__date">Aug 2024 — Mar 2025</div>
-          <div class="timeline__card">
-            <h3 class="timeline__role">Data Engineer & Data Scientist</h3>
-            <p class="timeline__company">Polynom &middot; Paris, France</p>
-            <ul class="timeline__details">
-              <li>Architected a centralized data platform unifying client data sources</li>
-              <li>Developed ELT pipelines translating business needs into technical solutions</li>
-              <li>Prototyped AI tools to automate internal processes</li>
-            </ul>
-            <div class="timeline__stack">GCP &middot; FastAPI &middot; PostgreSQL &middot; Airflow &middot; Docker</div>
-          </div>
-        </div>
-
-        <div class="timeline__entry">
-          <div class="timeline__dot" aria-hidden="true"></div>
-          <div class="timeline__date">Apr 2023 — Jul 2023</div>
-          <div class="timeline__card">
-            <h3 class="timeline__role">Research Assistant</h3>
-            <p class="timeline__company">University of Science and Technology of Hanoi &middot; Vietnam</p>
-            <ul class="timeline__details">
-              <li>Optimized magnetic sensor designs using finite element analysis and PSO</li>
-              <li>Co-authored IEEE peer-reviewed paper on sensor optimization</li>
-            </ul>
-            <div class="timeline__stack">Python &middot; Ansys &middot; MATLAB</div>
-          </div>
-        </div>
-
-        <div class="timeline__entry">
-          <div class="timeline__dot" aria-hidden="true"></div>
-          <div class="timeline__date">2023 — 2026</div>
-          <div class="timeline__card">
-            <h3 class="timeline__role">MSc Computer Science, AI & Data Science</h3>
-            <p class="timeline__company">Université de Technologie de Compiègne (UTC) &middot; France</p>
-            <ul class="timeline__details">
-              <li>Excellence with Honors — Data Warehousing, Computer Vision, Algorithms & Optimization</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="timeline__entry">
-          <div class="timeline__dot" aria-hidden="true"></div>
-          <div class="timeline__date">2020 — 2023</div>
-          <div class="timeline__card">
-            <h3 class="timeline__role">Bachelor's in Electrical Engineering (Top of the class)</h3>
-            <p class="timeline__company">CY Cergy Paris Université &middot; France</p>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== BLOG / NOTES ========== -->
-  <section id="blog" class="section blog">
-    <div class="container">
-      <div class="section__header">
-        <span class="section__number">05</span>
-        <h2 class="section__title">Technical Notes</h2>
-      </div>
-
-      <div class="blog__coming-soon" style="text-align: center; padding: 4rem 2rem;">
-        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="opacity: 0.4; margin-bottom: 1.5rem;">
-          <path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
-        </svg>
-        <h3 style="font-size: 1.25rem; margin-bottom: 0.75rem; opacity: 0.7;">Coming Soon</h3>
-        <p style="max-width: 480px; margin: 0 auto; opacity: 0.5; line-height: 1.6;">Articles on electronics, applied ML, and lessons learned from real-world projects are on the way.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== CONTACT ========== -->
-  <section id="contact" class="section contact">
-    <div class="container">
-      <div class="section__header">
-        <span class="section__number">06</span>
-        <h2 class="section__title">Get in Touch</h2>
-      </div>
-
-      <div class="contact__grid">
-        <div class="contact__text">
-          <p class="contact__intro">
-            Whether you're interested in research collaboration, have a data challenge to solve, or just want to discuss the future of AI — I'd love to hear from you.
-          </p>
-          <div class="contact__socials">
-            <a href="https://github.com/Massyle78" target="_blank" rel="noopener" class="social-link" aria-label="GitHub">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-              <span>GitHub</span>
-            </a>
-            <a href="https://www.linkedin.com/in/massyle-oumessaoud/" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-              <span>LinkedIn</span>
-            </a>
-            <a href="mailto:massyle.oumessaoud@etu.utc.fr" class="social-link" aria-label="Email">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-              <span>Email</span>
-            </a>
-          </div>
-        </div>
-
-        <form class="contact__form" action="https://formspree.io/f/mjgajeyo" method="POST">
-          <div class="form-group">
-            <label for="name" class="form-label">Name</label>
-            <input type="text" id="name" name="name" class="form-input" required autocomplete="name" />
-          </div>
-          <div class="form-group">
-            <label for="email" class="form-label">Email</label>
-            <input type="email" id="email" name="email" class="form-input" required autocomplete="email" />
-          </div>
-          <div class="form-group">
-            <label for="message" class="form-label">Message</label>
-            <textarea id="message" name="message" class="form-input form-textarea" rows="5" required></textarea>
-          </div>
-          <button type="submit" class="btn btn--primary btn--full">Send Message</button>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== FOOTER ========== -->
-  <footer class="footer">
-    <div class="container footer__inner">
-      <div class="footer__nav">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#publications">Research</a>
-        <a href="#experience">Experience</a>
-        <a href="#contact">Contact</a>
-      </div>
-      <p class="footer__copy">&copy; 2026 Massyle Oumessaoud.</p>
-    </div>
-  </footer>
-
-  <!-- ========== TERMINAL EASTER EGG ========== -->
-  <div class="terminal" id="terminal" aria-hidden="true">
-    <div class="terminal__header">
-      <span class="terminal__dot terminal__dot--red"></span>
-      <span class="terminal__dot terminal__dot--yellow"></span>
-      <span class="terminal__dot terminal__dot--green"></span>
-      <span class="terminal__title">massyle@portfolio:~$</span>
-      <button class="terminal__close" aria-label="Close terminal">&times;</button>
-    </div>
-    <div class="terminal__body" id="terminal-body">
-      <p><span class="terminal__prompt">$</span> cat about.txt</p>
-      <p class="terminal__output">Massyle Oumessaoud — AI Research Scientist</p>
-      <p class="terminal__output">Uppsala University | UTC MSc CS & AI</p>
-      <p class="terminal__output">---</p>
-      <p><span class="terminal__prompt">$</span> ls skills/</p>
-      <p class="terminal__output">pytorch/  scikit-learn/  gcp/  airflow/  langchain/  fastapi/  docker/</p>
-      <p><span class="terminal__prompt">$</span> echo $STATUS</p>
-      <p class="terminal__output">Open to research collaborations and exciting challenges.</p>
-      <p><span class="terminal__prompt">$</span> <span class="terminal__cursor">_</span></p>
-    </div>
-  </div>
-
-  <!-- Scripts -->
-  <script type="module" src="/src/js/main.js"></script>
-</body>
+    <script type="module" src="/src/js/main.js"></script>
+  </body>
 </html>
