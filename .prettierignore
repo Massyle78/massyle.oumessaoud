@@ -4,3 +4,6 @@ photos
 MurknaMurklor
 # HTML is kept hand-formatted (Prettier reflows inline content); html-validate checks it instead.
 index.html
+
+# Standalone legal page for the AIJobSearch Google OAuth app
+public/privacy.html
