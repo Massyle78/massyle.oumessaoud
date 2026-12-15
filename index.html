@@ -9,12 +9,17 @@
       content="Portfolio of Massyle Oumessaoud — Customer Engineer at S3NS (Thales × Google Cloud), former AI Research Scientist at Uppsala University, and Data Engineer. Building sovereign cloud and AI systems at the intersection of research and production."
     />
     <link rel="canonical" href="https://app.massyle-oumessaoud.cloud/" />
+    <link rel="alternate" hreflang="en" href="https://app.massyle-oumessaoud.cloud/" />
+    <link rel="alternate" hreflang="fr" href="https://app.massyle-oumessaoud.cloud/fr/" />
+    <link rel="alternate" hreflang="x-default" href="https://app.massyle-oumessaoud.cloud/" />
     <meta name="theme-color" content="#f5f5f0" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0a0a0f" media="(prefers-color-scheme: dark)" />
 
     <!-- Open Graph / Twitter -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Massyle Oumessaoud" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="fr_FR" />
     <meta property="og:title" content="Massyle Oumessaoud — Customer Engineer, Cloud & AI" />
     <meta
       property="og:description"
@@ -116,7 +121,7 @@
     <!-- ========== NAVIGATION ========== -->
     <header>
       <nav class="nav" aria-label="Main">
-        <a href="#hero" class="nav__logo" aria-label="Massyle Oumessaoud, back to top">M<span class="accent">.</span>O</a>
+        <a href="#hero" class="nav__logo" aria-label="Massyle Oumessaoud, back to top"><span translate="no">M<span class="accent">.</span>O</span></a>
         <div class="nav__links">
           <a href="#about" class="nav__link">About</a>
           <a href="#projects" class="nav__link">Projects</a>
@@ -126,6 +131,7 @@
           <a href="#contact" class="nav__link">Contact</a>
         </div>
         <div class="nav__actions">
+          <a class="lang-switch" href="/fr/" hreflang="fr" lang="fr" data-lang-switch aria-label="Lire ce site en français">FR</a>
           <button type="button" class="theme-toggle" aria-label="Toggle dark mode">
             <svg class="theme-toggle__icon theme-toggle__sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
               <circle cx="12" cy="12" r="5" />
@@ -157,8 +163,8 @@
         <canvas class="hero__canvas" aria-hidden="true"></canvas>
         <div class="hero__content">
           <h1 class="hero__title">
-            <span class="hero__title-line hero__reveal">Massyle</span>
-            <span class="hero__title-line hero__reveal">Oumessaoud<span class="accent">.</span></span>
+            <span class="hero__title-line hero__reveal" translate="no">Massyle</span>
+            <span class="hero__title-line hero__reveal" translate="no">Oumessaoud<span class="accent">.</span></span>
           </h1>
           <p class="hero__label hero__reveal">Customer Engineer &middot; Cloud &amp; AI</p>
           <p class="hero__subtitle hero__reveal">
@@ -244,13 +250,13 @@
               <p class="project-card__text"><strong>Problem:</strong> Tax authorities want generative AI on highly sensitive financial data, but the data must never leave a sovereign, controlled environment.</p>
               <p class="project-card__text"><strong>Approach:</strong> Contributed to Google&rsquo;s open-source Google Cloud Dedicated demos: BigQuery ML flags anomalous tax filings, and a RAG pipeline over BigQuery Vector Search grounds an LLM in tax policy. I first deployed open-weight models (Gemma / Mistral) on GKE GPUs with vLLM, then added Vertex AI Model Garden deployment for fast prototyping on the S3NS sovereign cloud.</p>
               <p class="project-card__text"><strong>Impact:</strong> Public, reusable reference for sovereign AI, with a switchable LLM backend (GKE or Vertex AI). Presented live to attendees at AdoptAI in Paris.</p>
-              <ul class="project-card__stack">
+              <ul class="project-card__stack" translate="no">
                 <li>GKE</li><li>Vertex AI</li><li>Model Garden</li><li>vLLM</li><li>BigQuery ML</li><li>RAG</li><li>Terraform</li>
               </ul>
               <div class="project-card__links">
                 <a href="https://github.com/GoogleCloudPlatform/google-cloud-dedicated-demos/tree/main/solutions/tax-enforcement" target="_blank" rel="noopener noreferrer" class="project-card__link">
                   <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-github" /></svg>
-                  GitHub
+                  <span translate="no">GitHub</span>
                 </a>
               </div>
             </div>
@@ -267,7 +273,7 @@
                 <p class="project-card__text"><strong>Problem:</strong> Medical staff struggle to interpret uncertainty in AI model outputs, leading to diagnostic errors.</p>
                 <p class="project-card__text"><strong>Approach:</strong> Designed Python-based decision support tools leveraging Bayesian classification models. Evaluated performance with novel 3D ROC curve metrics and built user-friendly interfaces for non-technical clinical teams.</p>
                 <p class="project-card__text"><strong>Impact:</strong> Translated complex statistical outputs into actionable clinical insights. Concluded with the final presentation of my master&rsquo;s thesis at Uppsala University.</p>
-                <ul class="project-card__stack">
+                <ul class="project-card__stack" translate="no">
                   <li>PyTorch</li><li>Pandas</li><li>NumPy</li><li>Scikit-learn</li>
                 </ul>
               </div>
@@ -283,7 +289,7 @@
                 <p class="project-card__text"><strong>Problem:</strong> Detecting and separating drones in a swarm whose frequency-hopping radio links (ExpressLRS over LoRa) collide in time and frequency, often below the noise floor.</p>
                 <p class="project-card__text"><strong>Approach:</strong> Built a physics-based synthetic I/Q dataset generator: LoRa chirp modulation, ExpressLRS-style hopping for 3 to 10 drones, and controllable noise down to &minus;20&nbsp;dB SNR, with ground truth, spectrograms and a DBSCAN baseline.</p>
                 <p class="project-card__text"><strong>Impact:</strong> Gave the team fully labelled recordings (~46k packets, 82% colliding in the 10-drone case) to develop and benchmark source-separation algorithms.</p>
-                <ul class="project-card__stack">
+                <ul class="project-card__stack" translate="no">
                   <li>Python</li><li>NumPy</li><li>SciPy</li><li>Signal Processing</li><li>RF / SDR</li>
                 </ul>
               </div>
@@ -299,7 +305,7 @@
                 <p class="project-card__text"><strong>Problem:</strong> People with disabilities such as autism often struggle to communicate and find their way in public transport: is this the right bus, the right direction, when to get off?</p>
                 <p class="project-card__text"><strong>Approach:</strong> With the association Le Foyer, which supports these people daily, prototyped a mobile app and accessible on-board screens using pictograms and a simple interface: route and direction checks, stop alerts and a one-tap request for assistance.</p>
                 <p class="project-card__text"><strong>Impact:</strong> A co-designed prototype built around the real needs of Le Foyer&rsquo;s residents and caregivers.</p>
-                <ul class="project-card__stack">
+                <ul class="project-card__stack" translate="no">
                   <li>Mobile</li><li>Accessibility</li><li>UX / Pictograms</li><li>Co-design</li>
                 </ul>
               </div>
@@ -315,13 +321,13 @@
                 <p class="project-card__text"><strong>Problem:</strong> Monitoring biodiversity at scale requires processing massive satellite imagery with AI agents.</p>
                 <p class="project-card__text"><strong>Approach:</strong> Built an MVP on Google Cloud using LangChain agents and Vertex AI to analyze satellite imagery for ecological pattern detection.</p>
                 <p class="project-card__text"><strong>Impact:</strong> Finalist presentation before a technical jury. Demonstrated viable cloud-native AI pipeline for environmental monitoring.</p>
-                <ul class="project-card__stack">
+                <ul class="project-card__stack" translate="no">
                   <li>LangChain</li><li>Vertex AI</li><li>GCP</li><li>Satellite APIs</li>
                 </ul>
                 <div class="project-card__links">
                   <a href="https://github.com/Massyle78/reforestAI" target="_blank" rel="noopener noreferrer" class="project-card__link">
                     <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-github" /></svg>
-                    GitHub
+                    <span translate="no">GitHub</span>
                   </a>
                 </div>
               </div>
@@ -337,7 +343,7 @@
                 <p class="project-card__text"><strong>Problem:</strong> Rising deepfake audio attacks require robust voice authentication systems.</p>
                 <p class="project-card__text"><strong>Approach:</strong> Combined ML models (SpeechBrain, Torchaudio) with rule-based expert systems to build a hybrid detection pipeline. Deployed via Streamlit for real-time testing.</p>
                 <p class="project-card__text"><strong>Impact:</strong> Sopra Steria Hackathon finalist. Demonstrated effective deepfake detection combining neural and symbolic AI.</p>
-                <ul class="project-card__stack">
+                <ul class="project-card__stack" translate="no">
                   <li>PyTorch</li><li>SpeechBrain</li><li>Torchaudio</li><li>Streamlit</li>
                 </ul>
               </div>
@@ -353,7 +359,7 @@
                 <p class="project-card__text"><strong>Problem:</strong> Fragmented client data sources causing slow processing, high costs, and data inconsistency.</p>
                 <p class="project-card__text"><strong>Approach:</strong> Architected a unified data platform on GCP with ELT pipelines (Airflow, FastAPI, PostgreSQL), Keycloak for auth, and Grafana for monitoring.</p>
                 <p class="project-card__text"><strong>Impact:</strong> Cut processing time significantly. Enabled sales teams to access unified analytics without engineering support.</p>
-                <ul class="project-card__stack">
+                <ul class="project-card__stack" translate="no">
                   <li>GCP</li><li>FastAPI</li><li>Airflow</li><li>PostgreSQL</li><li>Docker</li>
                 </ul>
               </div>
@@ -369,13 +375,13 @@
                 <p class="project-card__text"><strong>Problem:</strong> Sensitive medical data required secure, traceable ETL pipelines compliant with strict healthcare standards.</p>
                 <p class="project-card__text"><strong>Approach:</strong> Engineered end-to-end ETL pipelines on Snowflake with Spark, implementing full audit trails and CI/CD for reproducibility.</p>
                 <p class="project-card__text"><strong>Impact:</strong> Achieved full traceability compliance for medical data processing workflows.</p>
-                <ul class="project-card__stack">
+                <ul class="project-card__stack" translate="no">
                   <li>Snowflake</li><li>Spark</li><li>SQL</li><li>CI/CD</li>
                 </ul>
                 <div class="project-card__links">
                   <a href="https://github.com/paulcmt/SmartTeem" target="_blank" rel="noopener noreferrer" class="project-card__link">
                     <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-github" /></svg>
-                    GitHub
+                    <span translate="no">GitHub</span>
                   </a>
                 </div>
               </div>
@@ -403,7 +409,7 @@
                 <p class="pub-entry__meta">EEE-AM 2023 &middot; IEEE &middot; Co-authored</p>
                 <p class="pub-entry__desc">Optimized magnetic sensor designs using finite element analysis and particle swarm optimization, maximizing detection performance while respecting peak flux density constraints.</p>
                 <a href="https://doi.org/10.1109/EEE-AM58328.2023.10394938" target="_blank" rel="noopener noreferrer" class="pub-entry__link">
-                  DOI: 10.1109/EEE-AM58328.2023.10394938
+                  <span translate="no">DOI: 10.1109/EEE-AM58328.2023.10394938</span>
                   <svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#icon-external" /></svg>
                 </a>
               </div>
@@ -445,7 +451,7 @@
                   <li>Design SecNumCloud-compliant architectures and turn client needs into working proofs of concept</li>
                   <li>Contributed a sovereign tax-fraud-detection GenAI demo to Google&rsquo;s open-source Google Cloud Dedicated demos</li>
                 </ul>
-                <ul class="timeline__stack"><li>BigQuery</li><li>Vertex AI</li><li>Gemini</li><li>GKE</li><li>Networking</li></ul>
+                <ul class="timeline__stack" translate="no"><li>BigQuery</li><li>Vertex AI</li><li>Gemini</li><li>GKE</li><li>Networking</li></ul>
               </div>
             </li>
 
@@ -458,7 +464,7 @@
                   <li>Designed decision support tools for medical staff to interpret AI model uncertainty</li>
                   <li>Evaluated Bayesian models with novel 3D ROC metrics and built user-friendly interfaces for clinical teams</li>
                 </ul>
-                <ul class="timeline__stack"><li>PyTorch</li><li>Pandas</li><li>NumPy</li><li>Scikit-learn</li></ul>
+                <ul class="timeline__stack" translate="no"><li>PyTorch</li><li>Pandas</li><li>NumPy</li><li>Scikit-learn</li></ul>
               </div>
             </li>
 
@@ -472,7 +478,7 @@
                   <li>Developed ELT pipelines translating business needs into technical solutions</li>
                   <li>Prototyped AI tools to automate internal processes</li>
                 </ul>
-                <ul class="timeline__stack"><li>GCP</li><li>FastAPI</li><li>PostgreSQL</li><li>Airflow</li><li>Docker</li></ul>
+                <ul class="timeline__stack" translate="no"><li>GCP</li><li>FastAPI</li><li>PostgreSQL</li><li>Airflow</li><li>Docker</li></ul>
               </div>
             </li>
 
@@ -485,7 +491,7 @@
                   <li>Optimized magnetic sensor designs using finite element analysis and PSO</li>
                   <li>Co-authored IEEE peer-reviewed paper on sensor optimization</li>
                 </ul>
-                <ul class="timeline__stack"><li>Python</li><li>Ansys</li><li>MATLAB</li></ul>
+                <ul class="timeline__stack" translate="no"><li>Python</li><li>Ansys</li><li>MATLAB</li></ul>
               </div>
             </li>
 
@@ -556,19 +562,19 @@
                 <li>
                   <a href="https://github.com/Massyle78" target="_blank" rel="noopener noreferrer" class="social-link">
                     <svg class="icon icon--lg" aria-hidden="true" focusable="false"><use href="#icon-github" /></svg>
-                    GitHub
+                    <span translate="no">GitHub</span>
                   </a>
                 </li>
                 <li>
                   <a href="https://www.linkedin.com/in/massyle-oumessaoud/" target="_blank" rel="noopener noreferrer" class="social-link">
                     <svg class="icon icon--lg" aria-hidden="true" focusable="false"><use href="#icon-linkedin" /></svg>
-                    LinkedIn
+                    <span translate="no">LinkedIn</span>
                   </a>
                 </li>
                 <li>
                   <a href="mailto:massyle.oumessaoud@etu.utc.fr" class="social-link">
                     <svg class="icon icon--lg" aria-hidden="true" focusable="false"><use href="#icon-mail" /></svg>
-                    Email
+                    <span>Email</span>
                   </a>
                 </li>
               </ul>
@@ -605,12 +611,12 @@
           <a href="#notes">Notes</a>
           <a href="#contact">Contact</a>
         </nav>
-        <p class="footer__copy">&copy; 2026 Massyle Oumessaoud.</p>
+        <p class="footer__copy" translate="no">&copy; 2026 Massyle Oumessaoud.</p>
       </div>
     </footer>
 
     <!-- ========== TERMINAL EASTER EGG (press the ` key) ========== -->
-    <div class="terminal" id="terminal" role="dialog" aria-label="Terminal" hidden>
+    <div class="terminal" id="terminal" role="dialog" aria-label="Terminal" translate="no" hidden>
       <div class="terminal__header">
         <span class="terminal__dot terminal__dot--red" aria-hidden="true"></span>
         <span class="terminal__dot terminal__dot--yellow" aria-hidden="true"></span>

@@ -89,7 +89,7 @@ function renderCoreStack(stack, indent) {
       ({ domain, skills }) =>
         `${indent}<div class="skill-domain reveal">\n` +
         `${indent}  <h4 class="skill-domain__title">${escapeHtml(domain)}</h4>\n` +
-        `${indent}  <ul class="skill-domain__tags">\n` +
+        `${indent}  <ul class="skill-domain__tags" translate="no">\n` +
         skills.map((s) => `${indent}    <li class="skill-tag">${escapeHtml(s)}</li>`).join('\n') +
         `\n${indent}  </ul>\n` +
         `${indent}</div>`,
